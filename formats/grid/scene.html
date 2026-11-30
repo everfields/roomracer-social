@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=540,height=960">
+<style>
+@font-face { font-family: "Inter"; src: url("INTER_URL") format("truetype"); font-weight: 100 900; }
+:root {
+  --bg: #0b0c0e; --panel: #141518; --panel2: #1b1d21; --line: #2a2d32; --text: #ecebe6; --muted: #8b8f96;
+  --purple: #9d5cff; --green: #1fbf62; --yellow: #f2c200; --red: #ff4b3a; --kerb-red: #d7261e; --kerb-white: #efede6;
+  --accent: #e8412c; --tone: var(--accent);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 540px; height: 960px; overflow: hidden; background: var(--bg); color: var(--text);
+  font-family: "Inter", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+.num { font-feature-settings: "tnum" 1; }
+/* the pit lane at night: tarmac grain, a pit-wall light from the top, the kerb on the left edge */
+#bg { position: absolute; inset: 0; background: radial-gradient(120% 60% at 50% -10%, rgba(255,255,255,.07), transparent 60%), var(--bg); }
+#bg::after { content: ""; position: absolute; inset: 0; opacity: .08;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.9 0'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>"); }
+.kerb { position: absolute; left: 0; top: 0; bottom: 0; width: 10px;
+  background: repeating-linear-gradient(180deg, var(--kerb-red) 0 22px, var(--kerb-white) 22px 44px); }
+.top { position: absolute; left: 26px; right: 24px; top: 22px; display: flex; justify-content: space-between; align-items: baseline; }
+.brand { font-size: 17px; font-weight: 800; } .brand i { font-style: normal; color: var(--accent); }
+.tag { font-size: 14px; font-weight: 700; color: var(--muted); letter-spacing: .06em; text-transform: uppercase; }
+/* the question: big for the hook, then it docks above the tower */
+#q { position: absolute; left: 26px; right: 30px; top: 62px; transform-origin: 0 0; }
+#q .kicker { display: inline-block; font-size: 15px; font-weight: 800; padding: 5px 10px; border-radius: 4px; background: var(--tone); color: #fff; letter-spacing: .02em; }
+#q h1 { margin-top: 14px; font-size: 46px; line-height: 1.05; font-weight: 850; letter-spacing: -.025em; }
+#lights { position: absolute; left: 26px; top: 330px; display: flex; gap: 14px; padding: 14px 16px; background: #050506; border-radius: 10px; border: 1px solid var(--line); }
+#lights b { width: 52px; height: 52px; border-radius: 50%; background: #2a0f0d; box-shadow: inset 0 0 0 3px #1a0907; }
+#lights b.on { background: radial-gradient(circle at 40% 35%, #ff9a8a, #ff2a12 45%, #9e1205); box-shadow: 0 0 26px rgba(255,60,30,.75); }
+/* the timing tower */
+#tower { position: absolute; left: 26px; right: 30px; top: 232px; height: 506px; }
+#head { display: flex; justify-content: space-between; align-items: center; height: 34px; padding: 0 10px 0 0; border-bottom: 2px solid var(--tone); }
+#session { font-size: 15px; font-weight: 850; letter-spacing: .05em; text-transform: uppercase; background: var(--tone); color: #fff; padding: 6px 10px; border-radius: 4px 4px 0 0; }
+#session span { opacity: .75; margin-right: 8px; }
+#left { font-size: 14px; font-weight: 700; color: var(--muted); }
+#rows { position: relative; height: 470px; }
+.row { position: absolute; left: 0; right: 0; height: 36px; display: grid; grid-template-columns: 36px 4px 1fr auto auto; align-items: center;
+  column-gap: 10px; background: var(--panel); border-bottom: 1px solid #000; will-change: transform, opacity; }
+.row:nth-child(even) { background: var(--panel2); }
+.pos { height: 100%; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 850; background: #ecebe6; color: #0b0c0e; }
+.stripe { height: 70%; border-radius: 2px; background: var(--muted); }
+.nm { font-size: 17px; font-weight: 750; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.nm em { font-style: normal; color: var(--muted); font-weight: 600; margin-right: 6px; }
+.note { font-size: 15px; font-weight: 800; min-width: 54px; text-align: right; }
+.val { font-size: 19px; font-weight: 850; min-width: 70px; text-align: right; padding-right: 10px; }
+.out { position: absolute; right: 0; top: 0; bottom: 0; display: flex; align-items: center; gap: 8px; padding: 0 10px; background: var(--red); color: #fff;
+  font-size: 15px; font-weight: 850; letter-spacing: .03em; clip-path: inset(0 0 0 100%); }
+.out b { background: #fff; color: var(--red); padding: 2px 6px; border-radius: 3px; font-size: 13px; }
+.t-purple { color: #b98bff; } .t-green { color: var(--green); } .t-yellow { color: var(--yellow); } .t-red { color: var(--red); } .t-muted { color: var(--muted); }
+.s-purple { background: var(--purple); } .s-green { background: var(--green); } .s-yellow { background: var(--yellow); } .s-red { background: var(--red); }
+/* the winner, on the shelf with the page's own numbers */
+#win { position: absolute; left: 26px; right: 30px; top: 430px; padding: 18px 18px 16px; border-radius: 10px; background: linear-gradient(160deg, rgba(157,92,255,.30), rgba(157,92,255,.07) 60%), var(--panel);
+  border: 1px solid rgba(157,92,255,.8); opacity: 0; }
+#win .p { display: inline-block; font-size: 15px; font-weight: 900; background: var(--purple); color: #fff; padding: 4px 9px; border-radius: 4px; letter-spacing: .04em; }
+#win .wb { margin-top: 10px; font-size: 17px; color: var(--muted); font-weight: 700; }
+#win .wn { font-size: 34px; line-height: 1.06; font-weight: 850; letter-spacing: -.02em; }
+#win .wp { margin-top: 6px; font-size: 62px; font-weight: 900; letter-spacing: -.03em; }
+#win .facts { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 8px; }
+#win .facts span { font-size: 15px; font-weight: 750; padding: 6px 9px; border-radius: 4px; background: rgba(0,0,0,.35); border: 1px solid var(--line); }
+#win .facts span i { font-style: normal; color: var(--muted); margin-right: 5px; font-weight: 650; }
+#win .wl { margin-top: 10px; font-size: 15px; color: var(--muted); font-weight: 650; }
+/* the end: where the list lives */
+#end { position: absolute; left: 26px; right: 30px; top: 92px; display: flex; flex-direction: column; opacity: 0; }
+#end h2 { font-size: 44px; line-height: 1.06; font-weight: 850; letter-spacing: -.02em; }
+#end .sub { margin-top: 16px; font-size: 24px; line-height: 1.25; font-weight: 650; color: var(--muted); }
+#end .site { margin-top: 30px; align-self: flex-start; font-size: 24px; white-space: nowrap; font-weight: 850; padding: 12px 16px; border-radius: 8px; background: var(--accent); color: #fff; }
+#end .cta { margin-top: 14px; font-size: 20px; font-weight: 700; color: var(--text); }
+/* the field: every row's value as a bar, in the page's order; large under the lights, then docked at the foot */
+#field { position: absolute; left: 26px; right: 30px; top: 0; height: 0; }
+#field .bars { position: absolute; left: 0; right: 0; bottom: 24px; top: 0; display: flex; align-items: flex-end; gap: 5px; }
+#field .bars i { flex: 1; border-radius: 3px 3px 0 0; background: #ecebe6; }
+#field .bars i.x { background: rgba(255,75,58,.38); } #field .bars i.w { background: var(--purple); }
+#field .lab { position: absolute; left: 0; right: 0; bottom: 0; height: 18px; display: flex; justify-content: space-between;
+  font-size: 13px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); border-top: 2px solid var(--line); padding-top: 3px; }
+#fine { position: absolute; left: 26px; right: 110px; top: 752px; font-size: 13px; line-height: 1.35; color: var(--muted); opacity: 0; }
+</style>
+</head>
+<body>
+<div id="bg"></div><div class="kerb"></div>
+<div class="top"><div class="brand" id="brand">Room<i>Racer</i></div><div class="tag" id="tag"></div></div>
+<div id="q"><span class="kicker" id="kicker"></span><h1 id="title"></h1></div>
+<div id="lights"><b></b><b></b><b></b><b></b><b></b></div>
+<div id="tower"><div id="head"><div id="session"></div><div id="left" class="num"></div></div><div id="rows"></div></div>
+<div id="field"><div class="bars" id="bars"></div><div class="lab"><span id="flab"></span><span id="frange" class="num"></span></div></div>
+<div id="win"></div>
+<div id="end"></div>
+<div id="fine"></div>
+<script>
+// grid: one buyer's question, the page's own list as a timing tower, the buyer's rules knock parts out, one wins.
+// window.load(spec) builds it and returns the seconds; window.seek(t) draws the exact frame at t. No clock, no network.
+const FIELD = { hook: { top: 450, h: 250 }, race: { top: 752, h: 182 }, end: { top: 486, h: 250 } };
+const ROW = 38, ease = (x) => { x = Math.min(1, Math.max(0, x)); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const out3 = (x) => { x = Math.min(1, Math.max(0, x)); return 1 - Math.pow(1 - x, 3); };
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+let S, rowsEl = {}, layouts = [], knocks = {}, sessions = [];
+
+window.load = (spec) => {
+  S = spec;
+  if (spec.tone) document.documentElement.style.setProperty('--tone', spec.tone);
+  document.getElementById('tag').textContent = spec.tag || '';
+  document.getElementById('kicker').textContent = spec.hook.kicker || '';
+  document.getElementById('title').textContent = spec.hook.title;
+  document.getElementById('fine').textContent = spec.fine || '';
+  const box = document.getElementById('rows');
+  box.innerHTML = '';
+  for (const r of spec.rows) {
+    const el = document.createElement('div');
+    el.className = 'row';
+    el.innerHTML = `<div class="pos num"></div><div class="stripe ${r.tone ? 's-' + r.tone : ''}"></div>`
+      + `<div class="nm">${r.brand ? `<em>${esc(r.brand)}</em>` : ''}${esc(r.name)}</div>`
+      + `<div class="note num ${r.noteTone ? 't-' + r.noteTone : 't-muted'}">${esc(r.note)}</div><div class="val num">${esc(r.value)}</div>`
+      + `<div class="out"></div>`;
+    box.appendChild(el);
+    rowsEl[r.id] = el;
+  }
+  // the field: one bar per row, its height the row's value against the highest
+  const num = (v) => Number(String(v).replace(/[^0-9.]/g, '')) || 0, vals = spec.rows.map((r) => num(r.value)), top = Math.max(...vals, 1);
+  document.getElementById('bars').innerHTML = spec.rows.map((r, i) => `<i data-id="${esc(r.id)}" style="height:${Math.max(4, (100 * vals[i]) / top).toFixed(1)}%"></i>`).join('');
+  document.getElementById('flab').textContent = spec.field || `The field · ${spec.rows.length}`;
+  const lo = spec.rows[vals.indexOf(Math.min(...vals))].value, hi = spec.rows[vals.indexOf(top)].value;
+  document.getElementById('frange').textContent = `${lo} to ${hi}`;
+  // layouts in time: the grid, then the order after each round settles
+  let order = spec.rows.map((r) => r.id);
+  layouts = [{ at: spec.grid.at, order: [...order] }];
+  sessions = [{ at: spec.hook.start, label: spec.grid.label, sub: spec.grid.sub }];
+  sessions[0].at = spec.grid.start;
+  knocks = {};
+  for (const rd of spec.rounds) {
+    sessions.push({ at: rd.start, label: rd.label, sub: rd.sub });
+    for (const k of rd.out) knocks[k.id] = { at: k.at, why: k.why, settle: rd.settleAt };
+    order = (rd.order || order).filter((id) => !rd.out.some((k) => k.id === id));
+    layouts.push({ at: rd.settleAt, order: [...order] });
+  }
+  const w = spec.winner, wr = spec.rows.find((r) => r.id === w.id);
+  document.getElementById('win').innerHTML = `<span class="p">${esc(w.badge || 'P1')}</span>`
+    + (wr.brand ? `<div class="wb">${esc(wr.brand)}</div>` : '') + `<div class="wn">${esc(w.name || wr.name)}</div>`
+    + `<div class="wp num">${esc(w.price)}</div>`
+    + `<div class="facts">${(w.facts || []).map((f) => `<span><i>${esc(f.k)}</i><b class="${f.tone ? 't-' + f.tone : ''}">${esc(f.v)}</b></span>`).join('')}</div>`
+    + (w.line ? `<div class="wl">${esc(w.line)}</div>` : '');
+  const e = spec.end;
+  document.getElementById('end').innerHTML = `<h2>${esc(e.title)}</h2>` + (e.sub ? `<div class="sub">${esc(e.sub)}</div>` : '')
+    + `<div class="site">${esc(e.site)}</div>` + (e.cta ? `<div class="cta">${esc(e.cta)}</div>` : '');
+  window.seek(0);
+  return spec.total;
+};
+
+function layoutAt(t) {
+  let i = 0;
+  while (i + 1 < layouts.length && layouts[i + 1].at <= t) i++;
+  return i;
+}
+const yOf = (order, id) => { const k = order.indexOf(id); return k < 0 ? null : k * ROW; };
+
+window.seek = (t) => {
+  const s = S, hookEnd = s.grid.start;
+  // the question: full size for the hook, docked over the tower after
+  const dock = ease((t - hookEnd + 0.2) / 0.6);
+  const q = document.getElementById('q');
+  q.style.transform = `scale(${1 - 0.32 * dock})`;
+  q.style.top = `${62 - 4 * dock}px`;
+  // start lights: on one by one through the hook, out when the grid shows
+  const lights = document.getElementById('lights');
+  lights.style.opacity = t < hookEnd ? 1 : Math.max(0, 1 - (t - hookEnd) / 0.15);
+  [...lights.children].forEach((b, i) => b.classList.toggle('on', t < hookEnd && t >= (hookEnd * (i + 1)) / 6));
+  // the field: large under the lights for the hook, at the foot while the grid runs, large again under the page's path
+  const fld = document.getElementById('field'), back = ease((t - s.end.start) / 0.6);
+  fld.style.top = `${FIELD.hook.top + (FIELD.race.top - FIELD.hook.top) * dock + (FIELD.end.top - FIELD.race.top) * back}px`;
+  fld.style.height = `${FIELD.hook.h + (FIELD.race.h - FIELD.hook.h) * dock + (FIELD.end.h - FIELD.race.h) * back}px`;
+  for (const b of document.getElementById('bars').children) {
+    const k = knocks[b.dataset.id];
+    b.className = t >= s.winner.start && b.dataset.id === s.winner.id ? 'w' : k && t >= k.at ? 'x' : '';
+  }
+  // the tower
+  const tower = document.getElementById('tower');
+  tower.style.opacity = out3((t - hookEnd) / 0.25);
+  let si = 0;
+  while (si + 1 < sessions.length && sessions[si + 1].at <= t) si++;
+  const ses = sessions[si];
+  document.getElementById('session').innerHTML = `${ses.sub ? `<span>${esc(ses.sub)}</span>` : ''}${esc(ses.label)}`;
+  const li = layoutAt(t), cur = layouts[li], prev = layouts[Math.max(0, li - 1)];
+  const mv = li === 0 ? 1 : ease((t - cur.at) / 0.6);
+  const podium = t >= s.winner.start;
+  document.getElementById('left').textContent = podium ? '' : `${cur.order.length} left`;
+  for (const r of s.rows) {
+    const el = rowsEl[r.id], k = knocks[r.id];
+    const y1 = yOf(cur.order, r.id), y0 = yOf(prev.order, r.id) ?? y1;
+    let y = y1 ?? yOf(prev.order, r.id) ?? 0, op = 1;
+    if (y1 !== null && li > 0) y = y0 + (y1 - y0) * mv;
+    // the grid forms row by row
+    const k0 = s.rows.indexOf(r), gin = out3((t - s.grid.start - 0.12 * k0) / 0.35);
+    op = gin;
+    let x = (1 - gin) * 60;
+    const o = el.querySelector('.out');
+    if (k && t >= k.at) {
+      o.innerHTML = `OUT <b>${esc(k.why)}</b>`;
+      const tagIn = out3((t - k.at) / 0.25);
+      o.style.clipPath = `inset(0 0 0 ${100 - 100 * tagIn}%)`;
+      el.querySelector('.nm').style.color = 'var(--muted)';
+      el.querySelector('.note').style.opacity = 1 - tagIn;  // the tag never cuts the note in half
+      const gone = out3((t - k.settle + 0.1) / 0.45);
+      op *= 1 - gone; x -= 80 * gone;
+    } else { o.style.clipPath = 'inset(0 0 0 100%)'; el.querySelector('.nm').style.color = ''; el.querySelector('.note').style.opacity = ''; }
+    // the podium: only the top places stay
+    const place = cur.order.indexOf(r.id);
+    if (podium && place >= (s.winner.keep || 3)) op *= 1 - out3((t - s.winner.start) / 0.3);
+    const p = el.querySelector('.pos');
+    p.textContent = place >= 0 ? place + 1 : (yOf(prev.order, r.id) / ROW + 1);
+    const pc = podium && place >= 0 && place < 3 ? ['#9d5cff', '#1fbf62', '#f2c200'][place] : '';
+    p.style.background = pc || ''; p.style.color = pc ? (place === 2 ? '#0b0c0e' : '#fff') : '';
+    el.style.transform = `translate(${x}px, ${y}px)`;
+    el.style.opacity = op;
+  }
+  // winner card, then the end
+  const win = document.getElementById('win');
+  const wi = out3((t - s.winner.start - 0.3) / 0.45);
+  const endIn = out3((t - s.end.start) / 0.4);
+  win.style.opacity = wi * (1 - endIn);
+  win.style.transform = `translateY(${(1 - wi) * 40}px)`;
+  win.style.top = `${232 + 34 + Math.min(s.winner.keep || 3, cur.order.length) * ROW + 18}px`;
+  tower.style.opacity = Math.min(Number(tower.style.opacity), 1 - endIn);
+  q.style.opacity = 1 - endIn;
+  const end = document.getElementById('end');
+  end.style.opacity = endIn; end.style.transform = `translateY(${(1 - endIn) * 30}px)`;
+  document.getElementById('fine').style.opacity = out3((t - s.end.start) / 0.4);
+};
+// the fit guard: the docked question clears the tower, every row name fits its row, the winner card ends above the
+// field, and the end card above the field, which ends above the fine print. Returns what does not fit; frames.mjs fails the render on it.
+window.fit = () => {
+  const bad = [], fineTop = document.getElementById('fine').getBoundingClientRect().top;
+  window.seek(S.grid.start + 1);
+  const qb = document.getElementById('q').getBoundingClientRect().bottom, tt = document.getElementById('tower').getBoundingClientRect().top;
+  if (qb > tt - 4) bad.push(`the docked question ends at ${Math.round(qb)}px, the tower starts at ${Math.round(tt)}px`);
+  window.seek(S.hook.start + 0.5);
+  const hb = document.getElementById('q').getBoundingClientRect().bottom, lt = document.getElementById('lights').getBoundingClientRect().top;
+  if (hb > lt - 4) bad.push(`the hook question ends at ${Math.round(hb)}px, the lights start at ${Math.round(lt)}px`);
+  for (const r of S.rows) { const n = rowsEl[r.id].querySelector('.nm'); if (n.scrollWidth > n.clientWidth + 1) bad.push(`row ${r.id}: the name is cut`); }
+  window.seek(S.end.start - 0.05);
+  const wb = document.getElementById('win').getBoundingClientRect().bottom, rf = document.getElementById('field').getBoundingClientRect().top;
+  if (wb > rf - 8) bad.push(`the winner card ends at ${Math.round(wb)}px, the field starts at ${Math.round(rf)}px`);
+  window.seek(S.total - 0.05);
+  const end = document.getElementById('end'); let eb = 0;
+  end.querySelectorAll('*').forEach((e) => { eb = Math.max(eb, e.getBoundingClientRect().bottom); });
+  const site = end.querySelector('.site'); if (site && site.scrollWidth > site.clientWidth + 1) bad.push('the site path is cut');
+  const fr = document.getElementById('field').getBoundingClientRect();
+  if (eb > fr.top - 8) bad.push(`the end card ends at ${Math.round(eb)}px, the field starts at ${Math.round(fr.top)}px`);
+  if (fr.bottom > fineTop - 4) bad.push(`the field ends at ${Math.round(fr.bottom)}px, the fine print starts at ${Math.round(fineTop)}px`);
+  const lab = document.getElementById('flab'); if (lab.getBoundingClientRect().right > document.getElementById('frange').getBoundingClientRect().left - 8) bad.push('the field label runs into its range');
+  window.seek(0);
+  return bad;
+};
+</script>
+</body>
+</html>

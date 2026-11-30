@@ -1,0 +1,637 @@
+{
+  "week": "samples-grid",
+  "posts": [
+    {
+      "id": "sample-grid-ps5-top12",
+      "format": "grid",
+      "networks": [
+        "youtube"
+      ],
+      "title": "12 best-rated sim racing wheel bases. How many work on a PS5?",
+      "caption": "We ranked 44 wheel bases. Of the top 12, only two run on a PS5: the Fanatec ClubSport DD+ ($1,000) and the Gran Turismo DD Pro ($700). Prices are our estimates. We earn from qualifying purchases. #simracing #ps5",
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "prompts": {
+        "voice": "af_heart",
+        "speed": 1.08,
+        "spec": {
+          "tag": "Wheel bases · Nov 30",
+          "fine": "Prices are our estimates of typical US prices (Nov 30, 2026), not a store's price. Synthetic voice. We earn from qualifying purchases.",
+          "hook": {
+            "kicker": "PS5 owners",
+            "title": "Our 12 best-rated wheel bases. How many work on a PS5?",
+            "say": "Our twelve best-rated wheel bases. How many work on a PS5?"
+          },
+          "rows": [
+            {
+              "id": "simucube-3-pro",
+              "brand": "Simucube",
+              "name": "3 Pro",
+              "value": "$1,599",
+              "note": "87",
+              "noteTone": "purple"
+            },
+            {
+              "id": "simucube-3-ultimate",
+              "brand": "Simucube",
+              "name": "3 Ultimate",
+              "value": "$3,299",
+              "note": "85",
+              "noteTone": "green"
+            },
+            {
+              "id": "moza-r12-v2",
+              "brand": "Moza",
+              "name": "R12 V2",
+              "value": "$399",
+              "note": "84",
+              "noteTone": "green"
+            },
+            {
+              "id": "simagic-alpha-evo-pro",
+              "brand": "Simagic",
+              "name": "Alpha EVO Pro",
+              "value": "$699",
+              "note": "84",
+              "noteTone": "green"
+            },
+            {
+              "id": "moza-r21-ultra",
+              "brand": "Moza",
+              "name": "R21 Ultra",
+              "value": "$699",
+              "note": "83",
+              "noteTone": "green"
+            },
+            {
+              "id": "simagic-alpha-evo-ultra",
+              "brand": "Simagic",
+              "name": "Alpha EVO Ultra",
+              "value": "$969",
+              "note": "83",
+              "noteTone": "green"
+            },
+            {
+              "id": "fanatec-clubsport-dd-plus",
+              "brand": "Fanatec",
+              "name": "ClubSport DD+",
+              "value": "$1,000",
+              "note": "83",
+              "noteTone": "green"
+            },
+            {
+              "id": "asetek-invicta-wheelbase",
+              "brand": "Asetek",
+              "name": "Invicta Wheelbase",
+              "value": "$1,299",
+              "note": "83",
+              "noteTone": "green"
+            },
+            {
+              "id": "moza-r9-v3",
+              "brand": "Moza",
+              "name": "R9 V3",
+              "value": "$329",
+              "note": "82",
+              "noteTone": "green"
+            },
+            {
+              "id": "simagic-alpha-evo",
+              "brand": "Simagic",
+              "name": "Alpha EVO",
+              "value": "$549",
+              "note": "82",
+              "noteTone": "green"
+            },
+            {
+              "id": "fanatec-csl-dd-8nm",
+              "brand": "Fanatec",
+              "name": "CSL DD + Boost Kit 180",
+              "value": "$480",
+              "note": "81",
+              "noteTone": "green"
+            },
+            {
+              "id": "fanatec-gt-dd-pro",
+              "brand": "Fanatec",
+              "name": "Gran Turismo DD Pro",
+              "value": "$700",
+              "note": "81",
+              "noteTone": "green"
+            }
+          ],
+          "grid": {
+            "label": "Ranked by our score",
+            "sub": "Grid",
+            "say": "Here they are, in the order our list ranks them."
+          },
+          "rounds": [
+            {
+              "label": "Works on PS5",
+              "sub": "Rule 1",
+              "say": "Now take out every base that doesn't run on a PS5.",
+              "out": [
+                {
+                  "id": "simucube-3-pro",
+                  "why": "PC only"
+                },
+                {
+                  "id": "simucube-3-ultimate",
+                  "why": "PC only"
+                },
+                {
+                  "id": "moza-r12-v2",
+                  "why": "No PS5"
+                },
+                {
+                  "id": "simagic-alpha-evo-pro",
+                  "why": "PC only"
+                },
+                {
+                  "id": "moza-r21-ultra",
+                  "why": "No PS5"
+                },
+                {
+                  "id": "simagic-alpha-evo-ultra",
+                  "why": "PC only"
+                },
+                {
+                  "id": "asetek-invicta-wheelbase",
+                  "why": "PC only"
+                },
+                {
+                  "id": "moza-r9-v3",
+                  "why": "No PS5"
+                },
+                {
+                  "id": "simagic-alpha-evo",
+                  "why": "PC only"
+                },
+                {
+                  "id": "fanatec-csl-dd-8nm",
+                  "why": "No PS5"
+                }
+              ],
+              "outro": "Ten are out. Two are left."
+            }
+          ],
+          "winner": {
+            "id": "fanatec-clubsport-dd-plus",
+            "price": "$1,000",
+            "keep": 2,
+            "facts": [
+              {
+                "k": "Score",
+                "v": "83",
+                "tone": "green"
+              },
+              {
+                "k": "Force",
+                "v": "15 Nm"
+              },
+              {
+                "k": "Works on",
+                "v": "PS5 · PC"
+              }
+            ],
+            "line": "P2: Gran Turismo DD Pro, $700, down $100, wheel and pedals in the box.",
+            "say": "The best rated is the Fanatec ClubSport DD plus, about a thousand dollars, base only. The other is the Gran Turismo DD Pro: seven hundred, down a hundred, with a wheel and pedals."
+          },
+          "end": {
+            "title": "13 wheel bases on our list work on a PS5.",
+            "sub": "Each one with its price, its force and what it plugs into.",
+            "site": "roomracer.com/parts/wheel-bases",
+            "cta": "Full list: link in bio",
+            "say": "All 13 that work on a PS5 are on roomracer dot com, link in bio."
+          }
+        }
+      }
+    },
+    {
+      "id": "sample-grid-price-drops",
+      "format": "grid",
+      "networks": [
+        "youtube"
+      ],
+      "title": "12 wheel bases show a price drop today. Which one for a PS5 under $500?",
+      "caption": "12 wheel bases on our list show a price drop today. For a PS5 under $500, the biggest drop is the Logitech RS50: $450, down $80, direct drive. Prices are our estimates. We earn from qualifying purchases. #simracing #ps5",
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "prompts": {
+        "voice": "af_heart",
+        "speed": 1.08,
+        "spec": {
+          "tag": "Price drops · Nov 30",
+          "tone": "#1a9d52",
+          "fine": "Prices are our estimates of typical US prices (Nov 30, 2026), not a store's price. Synthetic voice. We earn from qualifying purchases.",
+          "hook": {
+            "kicker": "After Black Friday",
+            "title": "12 wheel bases are cheaper on our list today. Which one for a PS5?",
+            "say": "Twelve wheel bases are cheaper on our list today. Which one is for a PS5?"
+          },
+          "rows": [
+            {
+              "id": "logitech-g-pro-wheel-ps",
+              "brand": "Logitech",
+              "name": "G PRO (PlayStation)",
+              "value": "$800",
+              "note": "▼ $200",
+              "noteTone": "green"
+            },
+            {
+              "id": "fanatec-podium-dd",
+              "brand": "Fanatec",
+              "name": "Podium DD",
+              "value": "$1,000",
+              "note": "▼ $200",
+              "noteTone": "green"
+            },
+            {
+              "id": "logitech-rs50-system-xbox",
+              "brand": "Logitech",
+              "name": "RS50 (Xbox)",
+              "value": "$450",
+              "note": "▼ $180",
+              "noteTone": "green"
+            },
+            {
+              "id": "fanatec-clubsport-dd",
+              "brand": "Fanatec",
+              "name": "ClubSport DD",
+              "value": "$600",
+              "note": "▼ $100",
+              "noteTone": "green"
+            },
+            {
+              "id": "fanatec-gt-dd-pro",
+              "brand": "Fanatec",
+              "name": "Gran Turismo DD Pro",
+              "value": "$700",
+              "note": "▼ $100",
+              "noteTone": "green"
+            },
+            {
+              "id": "logitech-rs50-system-ps",
+              "brand": "Logitech",
+              "name": "RS50 (PlayStation)",
+              "value": "$450",
+              "note": "▼ $80",
+              "noteTone": "green"
+            },
+            {
+              "id": "thrustmaster-t300-rs-gt",
+              "brand": "Thrustmaster",
+              "name": "T300 RS GT",
+              "value": "$380",
+              "note": "▼ $69",
+              "noteTone": "green"
+            },
+            {
+              "id": "fanatec-csl-dd-5nm",
+              "brand": "Fanatec",
+              "name": "CSL DD",
+              "value": "$350",
+              "note": "▼ $50",
+              "noteTone": "green"
+            },
+            {
+              "id": "logitech-g29",
+              "brand": "Logitech",
+              "name": "G29 Driving Force",
+              "value": "$200",
+              "note": "▼ $30",
+              "noteTone": "green"
+            },
+            {
+              "id": "logitech-g920",
+              "brand": "Logitech",
+              "name": "G920 Driving Force",
+              "value": "$200",
+              "note": "▼ $30",
+              "noteTone": "green"
+            },
+            {
+              "id": "logitech-g923-ps",
+              "brand": "Logitech",
+              "name": "G923 (PlayStation)",
+              "value": "$210",
+              "note": "▼ $20",
+              "noteTone": "green"
+            },
+            {
+              "id": "logitech-g923-xbox",
+              "brand": "Logitech",
+              "name": "G923 (Xbox)",
+              "value": "$210",
+              "note": "▼ $20",
+              "noteTone": "green"
+            }
+          ],
+          "grid": {
+            "label": "Biggest drop first",
+            "sub": "Grid",
+            "say": "Here they are, biggest drop first."
+          },
+          "rounds": [
+            {
+              "label": "Works on PS5",
+              "sub": "Rule 1",
+              "say": "Take out the ones that don't run on a PS5.",
+              "out": [
+                {
+                  "id": "fanatec-podium-dd",
+                  "why": "No PS5"
+                },
+                {
+                  "id": "logitech-rs50-system-xbox",
+                  "why": "No PS5"
+                },
+                {
+                  "id": "fanatec-clubsport-dd",
+                  "why": "No PS5"
+                },
+                {
+                  "id": "fanatec-csl-dd-5nm",
+                  "why": "No PS5"
+                },
+                {
+                  "id": "logitech-g920",
+                  "why": "No PS5"
+                },
+                {
+                  "id": "logitech-g923-xbox",
+                  "why": "No PS5"
+                }
+              ]
+            },
+            {
+              "label": "Under $500",
+              "sub": "Rule 2",
+              "say": "Now keep it under five hundred.",
+              "out": [
+                {
+                  "id": "logitech-g-pro-wheel-ps",
+                  "why": "$800"
+                },
+                {
+                  "id": "fanatec-gt-dd-pro",
+                  "why": "$700"
+                }
+              ]
+            }
+          ],
+          "winner": {
+            "id": "logitech-rs50-system-ps",
+            "price": "$450",
+            "keep": 3,
+            "facts": [
+              {
+                "k": "Drop",
+                "v": "▼ $80",
+                "tone": "green"
+              },
+              {
+                "k": "Force",
+                "v": "8 Nm direct drive"
+              },
+              {
+                "k": "Score",
+                "v": "79"
+              }
+            ],
+            "line": "Wheel included. Pedals sold separately.",
+            "say": "Biggest drop under five hundred: the Logitech RS fifty for PlayStation. About four fifty, down eighty, and it's direct drive.",
+            "name": "RS50 System (PlayStation)"
+          },
+          "end": {
+            "title": "Every price drop shows in green on our list.",
+            "sub": "Wheel bases ranked, with this week's estimates.",
+            "site": "roomracer.com/parts/wheel-bases",
+            "cta": "Full list: link in bio",
+            "say": "Every drop is marked in green on roomracer dot com, link in bio."
+          }
+        }
+      }
+    },
+    {
+      "id": "sample-grid-load-cell-pedals",
+      "format": "grid",
+      "networks": [
+        "youtube"
+      ],
+      "title": "The cheapest load-cell pedals that plug into a console wheel base",
+      "caption": "A load-cell brake is the upgrade most people feel first. Six of our top 12 pedal sets are USB only, so PC only. The cheapest that plugs into a wheel base: Logitech RS Pedals, $130. Prices are our estimates. We earn from qualifying purchases. #simracing #simrig",
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "prompts": {
+        "voice": "af_heart",
+        "speed": 1.08,
+        "spec": {
+          "tag": "Pedals · Nov 30",
+          "tone": "#7a3fe0",
+          "fine": "Prices are our estimates of typical US prices (Nov 30, 2026), not a store's price. Synthetic voice. We earn from qualifying purchases.",
+          "hook": {
+            "kicker": "Racing on a console",
+            "title": "What are the cheapest load-cell pedals for my console?",
+            "say": "What are the cheapest load cell pedals I can use on a console?"
+          },
+          "rows": [
+            {
+              "id": "heusinkveld-ultimate-plus-3",
+              "brand": "Heusinkveld",
+              "name": "Ultimate+",
+              "value": "$1,399",
+              "note": "88",
+              "noteTone": "purple"
+            },
+            {
+              "id": "heusinkveld-sprint-3",
+              "brand": "Heusinkveld",
+              "name": "Sprint",
+              "value": "$799",
+              "note": "84",
+              "noteTone": "green"
+            },
+            {
+              "id": "asetek-invicta-pedals",
+              "brand": "Asetek",
+              "name": "Invicta Pedals",
+              "value": "$829",
+              "note": "84",
+              "noteTone": "green"
+            },
+            {
+              "id": "moza-crp2-pedals",
+              "brand": "Moza",
+              "name": "CRP2",
+              "value": "$369",
+              "note": "82",
+              "noteTone": "green"
+            },
+            {
+              "id": "logitech-pro-racing-pedals",
+              "brand": "Logitech",
+              "name": "PRO Racing Pedals",
+              "value": "$300",
+              "note": "80",
+              "noteTone": "green"
+            },
+            {
+              "id": "simagic-p1000",
+              "brand": "Simagic",
+              "name": "P1000",
+              "value": "$469",
+              "note": "80",
+              "noteTone": "green"
+            },
+            {
+              "id": "fanatec-clubsport-pedals-v3",
+              "brand": "Fanatec",
+              "name": "ClubSport Pedals V3",
+              "value": "$380",
+              "note": "79",
+              "noteTone": "green"
+            },
+            {
+              "id": "asetek-forte-pedals",
+              "brand": "Asetek",
+              "name": "Forte Pedals",
+              "value": "$460",
+              "note": "79",
+              "noteTone": "green"
+            },
+            {
+              "id": "thrustmaster-t-lcm",
+              "brand": "Thrustmaster",
+              "name": "T-LCM",
+              "value": "$239",
+              "note": "77",
+              "noteTone": "green"
+            },
+            {
+              "id": "logitech-rs-pedals",
+              "brand": "Logitech",
+              "name": "RS Pedals",
+              "value": "$130",
+              "note": "76",
+              "noteTone": "green"
+            },
+            {
+              "id": "fanatec-csl-pedals-lc",
+              "brand": "Fanatec",
+              "name": "CSL Pedals LC",
+              "value": "$220",
+              "note": "76",
+              "noteTone": "green"
+            },
+            {
+              "id": "asetek-la-prima-pedals",
+              "brand": "Asetek",
+              "name": "La Prima Pedals",
+              "value": "$335",
+              "note": "74",
+              "noteTone": "yellow"
+            }
+          ],
+          "grid": {
+            "label": "Ranked by our score",
+            "sub": "Grid",
+            "say": "Our twelve best-rated pedal sets."
+          },
+          "rounds": [
+            {
+              "label": "Plugs into a wheel base",
+              "sub": "Rule 1",
+              "say": "On a console, pedals plug into the wheel base. USB only means PC only.",
+              "out": [
+                {
+                  "id": "heusinkveld-ultimate-plus-3",
+                  "why": "USB: PC only"
+                },
+                {
+                  "id": "heusinkveld-sprint-3",
+                  "why": "USB: PC only"
+                },
+                {
+                  "id": "asetek-invicta-pedals",
+                  "why": "USB: PC only"
+                },
+                {
+                  "id": "simagic-p1000",
+                  "why": "USB: PC only"
+                },
+                {
+                  "id": "asetek-forte-pedals",
+                  "why": "USB: PC only"
+                },
+                {
+                  "id": "asetek-la-prima-pedals",
+                  "why": "USB: PC only"
+                }
+              ]
+            },
+            {
+              "label": "Under $250",
+              "sub": "Rule 2",
+              "say": "Keep it under two fifty, cheapest first.",
+              "out": [
+                {
+                  "id": "moza-crp2-pedals",
+                  "why": "$369"
+                },
+                {
+                  "id": "logitech-pro-racing-pedals",
+                  "why": "$300"
+                },
+                {
+                  "id": "fanatec-clubsport-pedals-v3",
+                  "why": "$380"
+                }
+              ],
+              "order": [
+                "logitech-rs-pedals",
+                "fanatec-csl-pedals-lc",
+                "thrustmaster-t-lcm"
+              ]
+            }
+          ],
+          "winner": {
+            "id": "logitech-rs-pedals",
+            "price": "$130",
+            "keep": 3,
+            "facts": [
+              {
+                "k": "Brake",
+                "v": "75 kg load cell",
+                "tone": "green"
+              },
+              {
+                "k": "Plugs into",
+                "v": "Logitech RS50 · PRO"
+              },
+              {
+                "k": "Score",
+                "v": "76"
+              }
+            ],
+            "line": "Or USB on a PC. Fanatec and Thrustmaster sets need their own brand's base.",
+            "say": "The cheapest: Logitech R S Pedals, about one thirty, for a Logitech RS fifty or PRO base. Fanatec and Thrustmaster sets plug into their own bases."
+          },
+          "end": {
+            "title": "Which pedals fit your wheel base?",
+            "sub": "Every set with its brake, its price and what it plugs into.",
+            "site": "roomracer.com/parts/pedals",
+            "cta": "Full list: link in bio",
+            "say": "Check which pedals fit your base on roomracer dot com, link in bio."
+          }
+        }
+      }
+    }
+  ]
+}
