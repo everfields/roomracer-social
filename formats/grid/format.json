@@ -1,4 +1,6 @@
 {
   "gpu": false,
-  "renders_on": "github"
+  "renders_on": "github",
+  "approved": "everfields/roomracer#202 (Carlos, /approve, 2026-12-01)",
+  "gate": "everfields/roomracer#202"
 }
