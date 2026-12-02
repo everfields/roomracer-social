@@ -418,6 +418,1040 @@
         "realistic": false
       },
       "latest": "2026-12-12T05:00:00Z"
+    },
+    {
+      "id": "2026-W50-grid-ps5-top12",
+      "format": "grid",
+      "networks": [
+        "tiktok",
+        "youtube"
+      ],
+      "title": "12 best-rated sim racing wheel bases. How many work on a PS5?",
+      "caption": "We rank 44 wheel bases. Of our 12 best-rated, only two run on a PS5: the Fanatec ClubSport DD+ (about $1,000, base only) and the Gran Turismo DD Pro (about $700, down $100, wheel and pedals in the box). Prices are our estimates. We earn from qualifying purchases. #simracing #ps5",
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "prompts": {
+        "voice": "af_heart",
+        "speed": 1.08,
+        "spec": {
+          "tag": "Wheel bases · Dec 2",
+          "fine": "Prices are our estimates of typical US prices (Dec 2, 2026), not a store's price. Synthetic voice. We earn from qualifying purchases.",
+          "hook": {
+            "kicker": "PS5 owners",
+            "title": "Our 12 best-rated wheel bases. How many work on a PS5?",
+            "say": "Our twelve best-rated wheel bases. How many work on a PS5?"
+          },
+          "rows": [
+            {
+              "id": "simucube-3-pro",
+              "brand": "Simucube",
+              "name": "3 Pro",
+              "value": "$1,599",
+              "note": "87",
+              "noteTone": "purple"
+            },
+            {
+              "id": "simucube-3-ultimate",
+              "brand": "Simucube",
+              "name": "3 Ultimate",
+              "value": "$3,299",
+              "note": "85",
+              "noteTone": "green"
+            },
+            {
+              "id": "moza-r12-v2",
+              "brand": "Moza",
+              "name": "R12 V2",
+              "value": "$399",
+              "note": "84",
+              "noteTone": "green"
+            },
+            {
+              "id": "simagic-alpha-evo-pro",
+              "brand": "Simagic",
+              "name": "Alpha EVO Pro",
+              "value": "$699",
+              "note": "84",
+              "noteTone": "green"
+            },
+            {
+              "id": "moza-r21-ultra",
+              "brand": "Moza",
+              "name": "R21 Ultra",
+              "value": "$699",
+              "note": "83",
+              "noteTone": "green"
+            },
+            {
+              "id": "simagic-alpha-evo-ultra",
+              "brand": "Simagic",
+              "name": "Alpha EVO Ultra",
+              "value": "$969",
+              "note": "83",
+              "noteTone": "green"
+            },
+            {
+              "id": "fanatec-clubsport-dd-plus",
+              "brand": "Fanatec",
+              "name": "ClubSport DD+",
+              "value": "$1,000",
+              "note": "83",
+              "noteTone": "green"
+            },
+            {
+              "id": "asetek-invicta-wheelbase",
+              "brand": "Asetek",
+              "name": "Invicta Wheelbase",
+              "value": "$1,299",
+              "note": "83",
+              "noteTone": "green"
+            },
+            {
+              "id": "moza-r9-v3",
+              "brand": "Moza",
+              "name": "R9 V3",
+              "value": "$329",
+              "note": "82",
+              "noteTone": "green"
+            },
+            {
+              "id": "simagic-alpha-evo",
+              "brand": "Simagic",
+              "name": "Alpha EVO",
+              "value": "$549",
+              "note": "82",
+              "noteTone": "green"
+            },
+            {
+              "id": "fanatec-csl-dd-8nm",
+              "brand": "Fanatec",
+              "name": "CSL DD + Boost Kit 180",
+              "value": "$480",
+              "note": "81",
+              "noteTone": "green"
+            },
+            {
+              "id": "fanatec-gt-dd-pro",
+              "brand": "Fanatec",
+              "name": "Gran Turismo DD Pro",
+              "value": "$700",
+              "note": "81",
+              "noteTone": "green"
+            }
+          ],
+          "grid": {
+            "label": "Ranked by our score",
+            "sub": "Grid",
+            "say": "Here they are, in the order our list ranks them."
+          },
+          "rounds": [
+            {
+              "label": "Works on PS5",
+              "sub": "Rule 1",
+              "say": "Now take out every base that doesn't run on a PS5.",
+              "out": [
+                {
+                  "id": "simucube-3-pro",
+                  "why": "PC only"
+                },
+                {
+                  "id": "simucube-3-ultimate",
+                  "why": "PC only"
+                },
+                {
+                  "id": "moza-r12-v2",
+                  "why": "No PS5"
+                },
+                {
+                  "id": "simagic-alpha-evo-pro",
+                  "why": "PC only"
+                },
+                {
+                  "id": "moza-r21-ultra",
+                  "why": "No PS5"
+                },
+                {
+                  "id": "simagic-alpha-evo-ultra",
+                  "why": "PC only"
+                },
+                {
+                  "id": "asetek-invicta-wheelbase",
+                  "why": "PC only"
+                },
+                {
+                  "id": "moza-r9-v3",
+                  "why": "No PS5"
+                },
+                {
+                  "id": "simagic-alpha-evo",
+                  "why": "PC only"
+                },
+                {
+                  "id": "fanatec-csl-dd-8nm",
+                  "why": "No PS5"
+                }
+              ],
+              "outro": "Ten are out. Two are left."
+            }
+          ],
+          "winner": {
+            "id": "fanatec-clubsport-dd-plus",
+            "price": "$1,000",
+            "keep": 2,
+            "facts": [
+              {
+                "k": "Score",
+                "v": "83",
+                "tone": "green"
+              },
+              {
+                "k": "Force",
+                "v": "15 Nm"
+              },
+              {
+                "k": "Works on",
+                "v": "PS5 · PC"
+              }
+            ],
+            "line": "P2: Gran Turismo DD Pro, $700, down $100, wheel and pedals in the box.",
+            "say": "The best rated is the Fanatec ClubSport DD plus, about a thousand dollars, base only. The other is the Gran Turismo DD Pro: seven hundred, down a hundred, with a wheel and pedals."
+          },
+          "end": {
+            "title": "13 wheel bases on our list work on a PS5.",
+            "sub": "Each one with its price, its force and what it plugs into.",
+            "site": "roomracer.com/parts/wheel-bases",
+            "cta": "Full list: link in bio",
+            "say": "All 13 that work on a PS5 are on roomracer dot com, link in bio."
+          }
+        }
+      },
+      "script": "Our 12 best-rated wheel bases: how many work on a PS5? / The grid in our list's order. / Rule: works on PS5. Ten out, PC only or no PS5. / P1 ClubSport DD+, $1,000, base only; P2 Gran Turismo DD Pro, $700, down $100. / All 13 PS5 bases on roomracer.com/parts/wheel-bases.",
+      "captions": {
+        "youtube": "We rank 44 wheel bases. Of our 12 best-rated, only two run on a PS5: the Fanatec ClubSport DD+ (about $1,000, base only) and the Gran Turismo DD Pro (about $700, down $100, wheel and pedals in the box). Prices are our estimates. We earn from qualifying purchases. #simracing #ps5\n\nAll 44 wheel bases, with what each one works on: https://roomracer.com/parts/wheel-bases?src=yt-grid"
+      },
+      "earliest": "2026-11-15T12:00:00Z"
+    },
+    {
+      "id": "2026-W50-grid-load-cell-pedals",
+      "format": "grid",
+      "networks": [
+        "tiktok",
+        "youtube"
+      ],
+      "title": "The cheapest load-cell pedals that plug into a console wheel base",
+      "caption": "On a console, pedals plug into the wheel base, so a USB-only set is PC only. Of our 12 best-rated pedal sets, the cheapest load-cell brake that still works on a console is Logitech's RS Pedals, about $130, for an RS50 or PRO base. Prices are our estimates. We earn from qualifying purchases. #simracing #loadcell",
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "prompts": {
+        "voice": "af_heart",
+        "speed": 1.08,
+        "spec": {
+          "tag": "Pedals · Dec 2",
+          "tone": "#7a3fe0",
+          "fine": "Prices are our estimates of typical US prices (Dec 2, 2026), not a store's price. Synthetic voice. We earn from qualifying purchases.",
+          "hook": {
+            "kicker": "Racing on a console",
+            "title": "What are the cheapest load-cell pedals for my console?",
+            "say": "What are the cheapest load cell pedals I can use on a console?"
+          },
+          "rows": [
+            {
+              "id": "heusinkveld-ultimate-plus-3",
+              "brand": "Heusinkveld",
+              "name": "Ultimate+",
+              "value": "$1,399",
+              "note": "88",
+              "noteTone": "purple"
+            },
+            {
+              "id": "heusinkveld-sprint-3",
+              "brand": "Heusinkveld",
+              "name": "Sprint",
+              "value": "$799",
+              "note": "84",
+              "noteTone": "green"
+            },
+            {
+              "id": "asetek-invicta-pedals",
+              "brand": "Asetek",
+              "name": "Invicta Pedals",
+              "value": "$829",
+              "note": "84",
+              "noteTone": "green"
+            },
+            {
+              "id": "moza-crp2-pedals",
+              "brand": "Moza",
+              "name": "CRP2",
+              "value": "$369",
+              "note": "82",
+              "noteTone": "green"
+            },
+            {
+              "id": "logitech-pro-racing-pedals",
+              "brand": "Logitech",
+              "name": "PRO Racing Pedals",
+              "value": "$300",
+              "note": "80",
+              "noteTone": "green"
+            },
+            {
+              "id": "simagic-p1000",
+              "brand": "Simagic",
+              "name": "P1000",
+              "value": "$469",
+              "note": "80",
+              "noteTone": "green"
+            },
+            {
+              "id": "fanatec-podium-pedals-sport",
+              "brand": "Fanatec",
+              "name": "Podium Pedals Sport",
+              "value": "$600",
+              "note": "80",
+              "noteTone": "green"
+            },
+            {
+              "id": "fanatec-clubsport-pedals-v3",
+              "brand": "Fanatec",
+              "name": "ClubSport Pedals V3",
+              "value": "$380",
+              "note": "79",
+              "noteTone": "green"
+            },
+            {
+              "id": "asetek-forte-pedals",
+              "brand": "Asetek",
+              "name": "Forte Pedals",
+              "value": "$460",
+              "note": "79",
+              "noteTone": "green"
+            },
+            {
+              "id": "thrustmaster-t-lcm",
+              "brand": "Thrustmaster",
+              "name": "T-LCM",
+              "value": "$239",
+              "note": "77",
+              "noteTone": "green"
+            },
+            {
+              "id": "logitech-rs-pedals",
+              "brand": "Logitech",
+              "name": "RS Pedals",
+              "value": "$130",
+              "note": "76",
+              "noteTone": "green"
+            },
+            {
+              "id": "fanatec-csl-pedals-lc",
+              "brand": "Fanatec",
+              "name": "CSL Pedals LC",
+              "value": "$220",
+              "note": "76",
+              "noteTone": "green"
+            }
+          ],
+          "grid": {
+            "label": "Ranked by our score",
+            "sub": "Grid",
+            "say": "Our twelve best-rated pedal sets."
+          },
+          "rounds": [
+            {
+              "label": "Plugs into a wheel base",
+              "sub": "Rule 1",
+              "say": "On a console, pedals plug into the wheel base. USB only means PC only.",
+              "out": [
+                {
+                  "id": "heusinkveld-ultimate-plus-3",
+                  "why": "USB: PC only"
+                },
+                {
+                  "id": "heusinkveld-sprint-3",
+                  "why": "USB: PC only"
+                },
+                {
+                  "id": "asetek-invicta-pedals",
+                  "why": "USB: PC only"
+                },
+                {
+                  "id": "simagic-p1000",
+                  "why": "USB: PC only"
+                },
+                {
+                  "id": "asetek-forte-pedals",
+                  "why": "USB: PC only"
+                }
+              ]
+            },
+            {
+              "label": "Under $250",
+              "sub": "Rule 2",
+              "say": "Keep it under two fifty, cheapest first.",
+              "out": [
+                {
+                  "id": "moza-crp2-pedals",
+                  "why": "$369"
+                },
+                {
+                  "id": "logitech-pro-racing-pedals",
+                  "why": "$300"
+                },
+                {
+                  "id": "fanatec-podium-pedals-sport",
+                  "why": "$600"
+                },
+                {
+                  "id": "fanatec-clubsport-pedals-v3",
+                  "why": "$380"
+                }
+              ],
+              "order": [
+                "logitech-rs-pedals",
+                "fanatec-csl-pedals-lc",
+                "thrustmaster-t-lcm"
+              ]
+            }
+          ],
+          "winner": {
+            "id": "logitech-rs-pedals",
+            "price": "$130",
+            "keep": 3,
+            "facts": [
+              {
+                "k": "Brake",
+                "v": "75 kg load cell",
+                "tone": "green"
+              },
+              {
+                "k": "Plugs into",
+                "v": "Logitech RS50 · PRO"
+              },
+              {
+                "k": "Score",
+                "v": "76"
+              }
+            ],
+            "line": "Or USB on a PC. Fanatec and Thrustmaster sets need their own brand's base.",
+            "say": "The cheapest: Logitech R S Pedals, about one thirty, for a Logitech RS fifty or PRO base. Fanatec and Thrustmaster sets plug into their own bases."
+          },
+          "end": {
+            "title": "Which pedals fit your wheel base?",
+            "sub": "Every set with its brake, its price and what it plugs into.",
+            "site": "roomracer.com/parts/pedals",
+            "cta": "Full list: link in bio",
+            "say": "Check which pedals fit your base on roomracer dot com, link in bio."
+          }
+        }
+      },
+      "script": "Cheapest load-cell pedals for a console? / Our 12 best-rated sets. / Rule 1: plugs into a wheel base, five USB-only sets out. / Rule 2: under $250, cheapest first. / P1 Logitech RS Pedals $130, then CSL + Load Cell Kit $220, T-LCM $239. / roomracer.com/parts/pedals.",
+      "captions": {
+        "youtube": "On a console, pedals plug into the wheel base, so a USB-only set is PC only. Of our 12 best-rated pedal sets, the cheapest load-cell brake that still works on a console is Logitech's RS Pedals, about $130, for an RS50 or PRO base. Prices are our estimates. We earn from qualifying purchases. #simracing #loadcell\n\nWhich pedals fit your wheel base: https://roomracer.com/parts/pedals?src=yt-grid"
+      },
+      "earliest": "2026-11-15T12:01:00Z"
+    },
+    {
+      "id": "2026-W50-grid-fold-away-cockpit",
+      "format": "grid",
+      "networks": [
+        "tiktok",
+        "youtube"
+      ],
+      "title": "Our 12 best-rated sim racing cockpits. Which one folds away, seat and all?",
+      "caption": "Of the 12 cockpits we rate highest, only three come with a seat in the box, and two of those fold away: the Playseat Challenge X Logitech G Edition (about $289) and the Next Level Racing GTLite Pro (about $299, aluminum). For a small room, measure the floor first. Prices are our estimates. We earn from qualifying purchases. #simracing #simrig",
+      "script": "Our 12 best-rated cockpits: which folds away, seat and all? / The grid in our list's order. / Rule 1: seat in the box, nine out. / Rule 2: folds away, the Trophy is out. / P1 Playseat Challenge X Logitech G Edition, $289; P2 NLR GTLite Pro, $299. / roomracer.com/parts/cockpits.",
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "prompts": {
+        "voice": "af_heart",
+        "speed": 1.08,
+        "spec": {
+          "tag": "Cockpits · Dec 2",
+          "tone": "#2f9e5b",
+          "fine": "Prices are our estimates of typical US prices (Dec 2, 2026), not a store's price. Synthetic voice. We earn from qualifying purchases.",
+          "hook": {
+            "kicker": "Small room",
+            "title": "Our 12 best-rated cockpits. Which one folds away, seat and all?",
+            "say": "Our twelve best-rated cockpits. Which one folds away, seat and all?"
+          },
+          "rows": [
+            {
+              "id": "sim-lab-gt1-evo",
+              "brand": "Sim-Lab",
+              "name": "GT1 Evo",
+              "value": "$449",
+              "note": "86",
+              "noteTone": "purple"
+            },
+            {
+              "id": "sim-lab-p1x-pro",
+              "brand": "Sim-Lab",
+              "name": "P1X Pro",
+              "value": "$749",
+              "note": "85",
+              "noteTone": "green"
+            },
+            {
+              "id": "trak-racer-tr80-lite",
+              "brand": "Trak Racer",
+              "name": "TR80 Lite",
+              "value": "$499",
+              "note": "84",
+              "noteTone": "green"
+            },
+            {
+              "id": "next-level-racing-f-gt-elite",
+              "brand": "Next Level",
+              "name": "F-GT Elite",
+              "value": "$899",
+              "note": "82",
+              "noteTone": "green"
+            },
+            {
+              "id": "next-level-racing-gt-elite",
+              "brand": "Next Level",
+              "name": "GTElite",
+              "value": "$699",
+              "note": "81",
+              "noteTone": "green"
+            },
+            {
+              "id": "playseat-trophy",
+              "brand": "Playseat",
+              "name": "Trophy",
+              "value": "$599",
+              "note": "77",
+              "noteTone": "green"
+            },
+            {
+              "id": "fanatec-csl-cockpit",
+              "brand": "Fanatec",
+              "name": "CSL Cockpit",
+              "value": "$250",
+              "note": "76",
+              "noteTone": "green"
+            },
+            {
+              "id": "trak-racer-tr8-pro",
+              "brand": "Trak Racer",
+              "name": "TR8 Pro",
+              "value": "$699",
+              "note": "76",
+              "noteTone": "green"
+            },
+            {
+              "id": "playseat-challenge-x-logitech-g",
+              "brand": "Playseat",
+              "name": "Challenge X",
+              "value": "$289",
+              "note": "74",
+              "noteTone": "yellow"
+            },
+            {
+              "id": "next-level-racing-gtlite-pro",
+              "brand": "Next Level",
+              "name": "GTLite Pro",
+              "value": "$299",
+              "note": "74",
+              "noteTone": "yellow"
+            },
+            {
+              "id": "next-level-racing-wheel-stand-2",
+              "brand": "Next Level",
+              "name": "Wheel Stand 2.0",
+              "value": "$279",
+              "note": "72",
+              "noteTone": "yellow"
+            },
+            {
+              "id": "next-level-racing-wheel-stand-dd",
+              "brand": "Next Level",
+              "name": "Wheel Stand DD",
+              "value": "$319",
+              "note": "71",
+              "noteTone": "yellow"
+            }
+          ],
+          "grid": {
+            "label": "Ranked by our score",
+            "sub": "Grid",
+            "say": "Here they are, in the order our list ranks them."
+          },
+          "rounds": [
+            {
+              "label": "Seat in the box",
+              "sub": "Rule 1",
+              "say": "First, the seat has to come in the box.",
+              "out": [
+                {
+                  "id": "sim-lab-gt1-evo",
+                  "why": "No seat"
+                },
+                {
+                  "id": "sim-lab-p1x-pro",
+                  "why": "No seat"
+                },
+                {
+                  "id": "trak-racer-tr80-lite",
+                  "why": "No seat"
+                },
+                {
+                  "id": "next-level-racing-f-gt-elite",
+                  "why": "No seat"
+                },
+                {
+                  "id": "next-level-racing-gt-elite",
+                  "why": "No seat"
+                },
+                {
+                  "id": "fanatec-csl-cockpit",
+                  "why": "No seat"
+                },
+                {
+                  "id": "trak-racer-tr8-pro",
+                  "why": "No seat"
+                },
+                {
+                  "id": "next-level-racing-wheel-stand-2",
+                  "why": "Stand only"
+                },
+                {
+                  "id": "next-level-racing-wheel-stand-dd",
+                  "why": "Stand only"
+                }
+              ],
+              "outro": "Nine are out. Three are left."
+            },
+            {
+              "label": "Folds away",
+              "sub": "Rule 2",
+              "say": "Then it has to fold away when the race is over.",
+              "out": [
+                {
+                  "id": "playseat-trophy",
+                  "why": "Doesn't fold"
+                }
+              ]
+            }
+          ],
+          "winner": {
+            "id": "playseat-challenge-x-logitech-g",
+            "price": "$289",
+            "keep": 2,
+            "facts": [
+              {
+                "k": "Score",
+                "v": "74",
+                "tone": "yellow"
+              },
+              {
+                "k": "Seat",
+                "v": "In the box"
+              },
+              {
+                "k": "Built for",
+                "v": "Logitech G wheels"
+              }
+            ],
+            "line": "P2: Next Level Racing GTLite Pro, $299, aluminum frame, seat in the box.",
+            "say": "P one is the Playseat Challenge X, Logitech G edition: about two eighty-nine, with the seat. Right behind it, the Next Level Racing GT Lite Pro, about two ninety-nine, in aluminum."
+          },
+          "end": {
+            "title": "Which cockpit fits your room?",
+            "sub": "Every frame with its price, its seat and how it folds.",
+            "site": "roomracer.com/parts/cockpits",
+            "cta": "Full list: link in bio",
+            "say": "Every cockpit, with its seat and its size, is on roomracer dot com, link in bio."
+          }
+        }
+      },
+      "captions": {
+        "youtube": "Of the 12 cockpits we rate highest, only three come with a seat in the box, and two of those fold away: the Playseat Challenge X Logitech G Edition (about $289) and the Next Level Racing GTLite Pro (about $299, aluminum). For a small room, measure the floor first. Prices are our estimates. We earn from qualifying purchases. #simracing #simrig\n\nAll 19 cockpits, with seat and size: https://roomracer.com/parts/cockpits?src=yt-grid"
+      },
+      "earliest": "2026-11-15T12:02:00Z"
+    },
+    {
+      "id": "2026-W50-grid-ps5-box-under-400",
+      "format": "grid",
+      "networks": [
+        "tiktok",
+        "youtube"
+      ],
+      "title": "Wheel and pedals in one box, for a PS5, under $400: which one?",
+      "caption": "Take the 10 best-rated wheels on our list that come with pedals in the box. Four cost over $400, and four of the rest don't run on a PS5. Two are left: the Thrustmaster T248R, about $300 and 3.1 Nm, and the T300 RS GT, down $69 to about $380. Prices are our estimates. We earn from qualifying purchases. #ps5 #granturismo7 #simracing",
+      "script": "Wheel and pedals in one box, PS5, under $400: which one? / Our 10 best-rated wheels with pedals in the box, in our list's order. / Rule 1: under $400, four out. / Rule 2: works on PS5, four out. / P1 Thrustmaster T248R $300; P2 T300 RS GT $380, down $69. / roomracer.com/parts/wheel-bases.",
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "prompts": {
+        "voice": "af_heart",
+        "speed": 1.08,
+        "spec": {
+          "tag": "Wheel + pedals · Dec 2",
+          "fine": "Prices are our estimates of typical US prices (Dec 2, 2026), not a store's price. Synthetic voice. We earn from qualifying purchases.",
+          "hook": {
+            "kicker": "PS5, first wheel",
+            "title": "Wheel and pedals in one box, for a PS5, under $400. Which one?",
+            "say": "Wheel and pedals in one box, for a PS5, under four hundred dollars. Which one?"
+          },
+          "rows": [
+            {
+              "id": "fanatec-gt-dd-pro",
+              "brand": "Fanatec",
+              "name": "Gran Turismo DD Pro",
+              "value": "$700",
+              "note": "▼ $100",
+              "noteTone": "green"
+            },
+            {
+              "id": "moza-r5-pro",
+              "brand": "Moza",
+              "name": "R5 Pro",
+              "value": "$399",
+              "note": "78",
+              "noteTone": "green"
+            },
+            {
+              "id": "moza-r5-bundle",
+              "brand": "Moza",
+              "name": "R5",
+              "value": "$379",
+              "note": "77",
+              "noteTone": "green"
+            },
+            {
+              "id": "thrustmaster-t598",
+              "brand": "Thrustmaster",
+              "name": "T598",
+              "value": "$600",
+              "note": "73",
+              "noteTone": "yellow"
+            },
+            {
+              "id": "moza-r3-xbox-bundle",
+              "brand": "Moza",
+              "name": "R3",
+              "value": "$329",
+              "note": "72",
+              "noteTone": "yellow"
+            },
+            {
+              "id": "thrustmaster-t-gt-iii",
+              "brand": "Thrustmaster",
+              "name": "T-GT III",
+              "value": "$750",
+              "note": "72",
+              "noteTone": "yellow"
+            },
+            {
+              "id": "thrustmaster-t598-x",
+              "brand": "Thrustmaster",
+              "name": "T598-X",
+              "value": "$600",
+              "note": "71",
+              "noteTone": "yellow"
+            },
+            {
+              "id": "thrustmaster-t248r",
+              "brand": "Thrustmaster",
+              "name": "T248R",
+              "value": "$300",
+              "note": "70",
+              "noteTone": "yellow"
+            },
+            {
+              "id": "thrustmaster-t248-xbox",
+              "brand": "Thrustmaster",
+              "name": "T248 (Xbox)",
+              "value": "$300",
+              "note": "68",
+              "noteTone": "yellow"
+            },
+            {
+              "id": "thrustmaster-t300-rs-gt",
+              "brand": "Thrustmaster",
+              "name": "T300 RS GT",
+              "value": "$380",
+              "note": "▼ $69",
+              "noteTone": "green"
+            }
+          ],
+          "field": "In one box · 10",
+          "grid": {
+            "label": "Wheel + pedals in the box",
+            "sub": "Grid",
+            "say": "Our ten best-rated wheels with pedals in the box, best first."
+          },
+          "rounds": [
+            {
+              "label": "Under $400",
+              "sub": "Rule 1",
+              "say": "First, keep it under four hundred dollars.",
+              "out": [
+                {
+                  "id": "fanatec-gt-dd-pro",
+                  "why": "$700"
+                },
+                {
+                  "id": "thrustmaster-t598",
+                  "why": "$600"
+                },
+                {
+                  "id": "thrustmaster-t-gt-iii",
+                  "why": "$750"
+                },
+                {
+                  "id": "thrustmaster-t598-x",
+                  "why": "$600"
+                }
+              ],
+              "outro": "Six are left."
+            },
+            {
+              "label": "Works on PS5",
+              "sub": "Rule 2",
+              "say": "Now take out every box that won't run on a PS5.",
+              "out": [
+                {
+                  "id": "moza-r5-pro",
+                  "why": "PC only"
+                },
+                {
+                  "id": "moza-r5-bundle",
+                  "why": "No PS5"
+                },
+                {
+                  "id": "moza-r3-xbox-bundle",
+                  "why": "No PS5"
+                },
+                {
+                  "id": "thrustmaster-t248-xbox",
+                  "why": "No PS5"
+                }
+              ],
+              "outro": "Two are left."
+            }
+          ],
+          "winner": {
+            "id": "thrustmaster-t248r",
+            "price": "$300",
+            "keep": 2,
+            "facts": [
+              {
+                "k": "Score",
+                "v": "70",
+                "tone": "yellow"
+              },
+              {
+                "k": "Force",
+                "v": "3.1 Nm"
+              },
+              {
+                "k": "Works on",
+                "v": "PS5 · PC"
+              }
+            ],
+            "line": "P2: Thrustmaster T300 RS GT, $380, down $69, three pedals.",
+            "say": "P one: the Thrustmaster T two forty-eight R, about three hundred, wheel and pedals for a PS5. Behind it, the T three hundred R S G T, down sixty-nine to about three eighty."
+          },
+          "end": {
+            "title": "What's in every box, and what it runs on.",
+            "sub": "Every wheel base we rank, with its price and its force.",
+            "site": "roomracer.com/parts/wheel-bases",
+            "cta": "Full list: link in bio",
+            "say": "What's in each box is on roomracer dot com, link in bio."
+          }
+        }
+      },
+      "captions": {
+        "youtube": "Take the 10 best-rated wheels on our list that come with pedals in the box. Four cost over $400, and four of the rest don't run on a PS5. Two are left: the Thrustmaster T248R, about $300 and 3.1 Nm, and the T300 RS GT, down $69 to about $380. Prices are our estimates. We earn from qualifying purchases. #ps5 #granturismo7 #simracing\n\nEvery wheel base, with what comes in the box: https://roomracer.com/parts/wheel-bases?src=yt-grid"
+      },
+      "earliest": "2026-11-15T12:03:00Z"
+    },
+    {
+      "id": "2026-W50-grid-h-and-sequential",
+      "format": "grid",
+      "networks": [
+        "tiktok",
+        "youtube"
+      ],
+      "title": "One shifter for H-pattern and sequential, under $200?",
+      "caption": "Rally wants a sequential, GT cars an H-pattern. Of the 8 shifters we rank, three do both, and one costs under $200: the Thrustmaster TH8A, about $150, 7 gears plus reverse. On a console it plugs into a Thrustmaster wheel base; on a PC it's USB. Prices are our estimates. We earn from qualifying purchases. #simracing #shifter",
+      "script": "One shifter for H-pattern and sequential, under $200? / The 8 we rank, in order. / Rule 1: does both, five out. / Rule 2: under $200, two out. / P1 Thrustmaster TH8A, $150: Thrustmaster base on console, USB on PC. / roomracer.com/parts/shifters.",
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "prompts": {
+        "voice": "af_heart",
+        "speed": 1.08,
+        "spec": {
+          "tag": "Shifters · Dec 2",
+          "tone": "#d4a017",
+          "fine": "Prices are our estimates of typical US prices (Dec 2, 2026), not a store's price. Synthetic voice. We earn from qualifying purchases.",
+          "hook": {
+            "kicker": "Rally and GT",
+            "title": "One shifter for H-pattern and sequential, under $200?",
+            "say": "One shifter that does H pattern and sequential, for under two hundred dollars?"
+          },
+          "rows": [
+            {
+              "id": "heusinkveld-sim-shifter-sequential",
+              "brand": "Heusinkveld",
+              "name": "Sequential",
+              "value": "$299",
+              "note": "83",
+              "noteTone": "green"
+            },
+            {
+              "id": "simagic-ds-8x",
+              "brand": "Simagic",
+              "name": "DS-8X",
+              "value": "$299",
+              "note": "80",
+              "noteTone": "green"
+            },
+            {
+              "id": "fanatec-clubsport-shifter-sq-v1-5",
+              "brand": "Fanatec",
+              "name": "ClubSport SQ V1.5",
+              "value": "$230",
+              "note": "▼ $70",
+              "noteTone": "green"
+            },
+            {
+              "id": "thrustmaster-th8a",
+              "brand": "Thrustmaster",
+              "name": "TH8A",
+              "value": "$150",
+              "note": "76",
+              "noteTone": "green"
+            },
+            {
+              "id": "moza-sgp-shifter",
+              "brand": "Moza",
+              "name": "SGP",
+              "value": "$129",
+              "note": "74",
+              "noteTone": "yellow"
+            },
+            {
+              "id": "moza-hgp-shifter",
+              "brand": "Moza",
+              "name": "HGP",
+              "value": "$149",
+              "note": "71",
+              "noteTone": "yellow"
+            },
+            {
+              "id": "thrustmaster-th8s",
+              "brand": "Thrustmaster",
+              "name": "TH8S",
+              "value": "$80",
+              "note": "63"
+            },
+            {
+              "id": "logitech-driving-force-shifter",
+              "brand": "Logitech",
+              "name": "Driving Force Shifter",
+              "value": "$40",
+              "note": "▼ $5",
+              "noteTone": "green"
+            }
+          ],
+          "grid": {
+            "label": "Ranked by our score",
+            "sub": "Grid",
+            "say": "All eight shifters we rank, best first."
+          },
+          "rounds": [
+            {
+              "label": "H-pattern + sequential",
+              "sub": "Rule 1",
+              "say": "Rally and GT: it has to do both.",
+              "out": [
+                {
+                  "id": "heusinkveld-sim-shifter-sequential",
+                  "why": "Sequential"
+                },
+                {
+                  "id": "moza-sgp-shifter",
+                  "why": "Sequential"
+                },
+                {
+                  "id": "moza-hgp-shifter",
+                  "why": "H only"
+                },
+                {
+                  "id": "thrustmaster-th8s",
+                  "why": "H only"
+                },
+                {
+                  "id": "logitech-driving-force-shifter",
+                  "why": "H only"
+                }
+              ],
+              "outro": "Three do both."
+            },
+            {
+              "label": "Under $200",
+              "sub": "Rule 2",
+              "say": "And it has to cost under two hundred.",
+              "out": [
+                {
+                  "id": "simagic-ds-8x",
+                  "why": "$299"
+                },
+                {
+                  "id": "fanatec-clubsport-shifter-sq-v1-5",
+                  "why": "$230"
+                }
+              ]
+            }
+          ],
+          "winner": {
+            "id": "thrustmaster-th8a",
+            "price": "$150",
+            "keep": 1,
+            "facts": [
+              {
+                "k": "Score",
+                "v": "76",
+                "tone": "green"
+              },
+              {
+                "k": "Gears",
+                "v": "7+R · sequential"
+              },
+              {
+                "k": "Plugs into",
+                "v": "Thrustmaster base · USB"
+              }
+            ],
+            "line": "On a console it needs a Thrustmaster base. H-pattern needs a clutch pedal.",
+            "say": "One is left: the Thrustmaster T H eight A, about a hundred and fifty. On a console it plugs into a Thrustmaster wheel base. On a PC, it is U S B."
+          },
+          "end": {
+            "title": "Eight shifters, and what each plugs into.",
+            "sub": "Price, gears and the base it needs.",
+            "site": "roomracer.com/parts/shifters",
+            "cta": "Full list: link in bio",
+            "say": "All eight are on roomracer dot com, link in bio."
+          }
+        }
+      },
+      "captions": {
+        "youtube": "Rally wants a sequential, GT cars an H-pattern. Of the 8 shifters we rank, three do both, and one costs under $200: the Thrustmaster TH8A, about $150, 7 gears plus reverse. On a console it plugs into a Thrustmaster wheel base; on a PC it's USB. Prices are our estimates. We earn from qualifying purchases. #simracing #shifter\n\nAll 8 shifters, with what each plugs into: https://roomracer.com/parts/shifters?src=yt-grid"
+      },
+      "earliest": "2026-11-15T12:04:00Z"
     }
   ]
 }
