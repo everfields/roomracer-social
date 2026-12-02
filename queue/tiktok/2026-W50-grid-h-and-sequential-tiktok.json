@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-grid-h-and-sequential-tiktok",
+  "network": "tiktok",
+  "format": "grid",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-grid-h-and-sequential.mp4",
+    "sha256": "1ce77d1addf25d168e7573e6533758a7d78218227df83a902733f7bef335fb63",
+    "kind": "video"
+  },
+  "caption": "Rally wants a sequential, GT cars an H-pattern. Of the 8 shifters we rank, three do both, and one costs under $200: the Thrustmaster TH8A, about $150, 7 gears plus reverse. On a console it plugs into a Thrustmaster wheel base; on a PC it's USB. Prices are our estimates. We earn from qualifying purchases. #simracing #shifter",
+  "title": "One shifter for H-pattern and sequential, under $200?",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-11-15T12:04:00Z"
+}
