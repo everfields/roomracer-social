@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-grid-ps5-box-under-400-tiktok",
+  "network": "tiktok",
+  "format": "grid",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-grid-ps5-box-under-400.mp4",
+    "sha256": "d8d16f7eb3daee9db0f33dec00b84e5c2bec383f1b45d1215f87c05172a8dace",
+    "kind": "video"
+  },
+  "caption": "Take the 10 best-rated wheels on our list that come with pedals in the box. Four cost over $400, and four of the rest don't run on a PS5. Two are left: the Thrustmaster T248R, about $300 and 3.1 Nm, and the T300 RS GT, down $69 to about $380. Prices are our estimates. We earn from qualifying purchases. #ps5 #granturismo7 #simracing",
+  "title": "Wheel and pedals in one box, for a PS5, under $400: which one?",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-11-15T12:03:00Z"
+}
