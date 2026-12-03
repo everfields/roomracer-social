@@ -1,0 +1,21 @@
+{
+  "id": "2026-W48-answer-which-games-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W48",
+  "media": {
+    "file": "2026-W48-answer-which-games.mp4",
+    "sha256": "04de077a921a773fbf954180e6200001c8997c77caf4fc870a259256e99fe24f",
+    "kind": "video"
+  },
+  "caption": "Which PS5 games work with these racing wheels? Gran Turismo 7, Assetto Corsa Competizione and Assetto Corsa, on all three of our PS5 setups, from $439 with the TV you have. Prices are our estimates. We earn from qualifying purchases. #granturismo7 #ps5\n\nThe three setups and their games: https://roomracer.com/gifts/ps5-racing-wheel?src=yt-answer",
+  "title": "Which PS5 games work with a racing wheel? Gran Turismo 7 and two more",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-03T05:00:00Z"
+}
