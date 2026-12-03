@@ -1,0 +1,21 @@
+{
+  "id": "2026-W48-answer-outlets-tiktok",
+  "network": "tiktok",
+  "format": "answer",
+  "batch": "2026-W48",
+  "media": {
+    "file": "2026-W48-answer-outlets.mp4",
+    "sha256": "f01fa77b4c2a72aa9314a6b334e86b8217d8ebf7a80dbd4053c755a7fed4b157",
+    "kind": "video"
+  },
+  "caption": "How many outlets does a PS5 racing wheel need? With the TV you already have, one more: the wheel base. Pedals and the wheel plug into the base, and the base into the PS5. We earn from qualifying purchases. #ps5 #simracing",
+  "title": "How many outlets does a PS5 racing wheel need? One new one",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-01T05:00:00Z"
+}
