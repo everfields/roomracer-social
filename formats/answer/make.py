@@ -102,6 +102,5 @@ def make(post, out_dir, kit):
     video = out_dir / "video.mp4"
     kit.run("-framerate", "30", "-i", str(frames / "f%05d.jpg"), "-t", f"{total:.3f}", "-vf", "format=yuv420p", "-c:v", "libx264",
             "-preset", "medium", "-crf", "18", "-an", str(video))
-    bed = kit.bed(total, out_dir / "bed.wav", root_hz=98.0, volume=0.035)
-    final = kit.finish(video, out_dir / "final.mp4", voice=voice, bed=bed)
+    final = kit.finish(video, out_dir / "final.mp4", voice=voice, bed=None)  # voice only: the drone bed sat ~9 dB under speech (2026-12-03)
     return {"file": final, "ai": {"generated": False}}
