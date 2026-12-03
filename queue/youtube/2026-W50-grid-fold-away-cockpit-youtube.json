@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-grid-fold-away-cockpit-youtube",
+  "network": "youtube",
+  "format": "grid",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-grid-fold-away-cockpit.mp4",
+    "sha256": "f33ed03c0486d7240ee20538917d7557d507506b206123fedce4d9b5bd7f637d",
+    "kind": "video"
+  },
+  "caption": "Of the 12 cockpits we rate highest, only three come with a seat in the box, and two of those fold away: the Playseat Challenge X Logitech G Edition (about $289) and the Next Level Racing GTLite Pro (about $299, aluminum). For a small room, measure the floor first. Prices are our estimates. We earn from qualifying purchases. #simracing #simrig\n\nAll 19 cockpits, with seat and size: https://roomracer.com/parts/cockpits?src=yt-grid",
+  "title": "Our 12 best-rated sim racing cockpits. Which one folds away, seat and all?",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-11-15T12:02:00Z"
+}
