@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-grid-handbrake-console-tiktok",
+  "network": "tiktok",
+  "format": "grid",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-grid-handbrake-console.mp4",
+    "sha256": "f4f0c34e098f11b7e36a24d210bec2088086097f852656864aec327a0b5617f6",
+    "kind": "video"
+  },
+  "caption": "Rally and drift on a PS5 or Xbox want a handbrake, but four of the six we rank connect by USB only, so they need a PC. Two work on a console through the wheel base: the Fanatec ClubSport Handbrake V2, about $230, into a Fanatec base, and the Thrustmaster TSS Sparco Mod+, about $249, into a Thrustmaster base. Prices are our estimates. We earn from qualifying purchases. #simracing #rally",
+  "title": "A sim racing handbrake that works on a console: which one?",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-11-15T12:14:00Z"
+}
