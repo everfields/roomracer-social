@@ -1,0 +1,826 @@
+{
+ "week": "2026-W51",
+ "posts": [
+  {
+   "id": "2026-W51-grid-seat-folds-under-250",
+   "format": "grid",
+   "networks": [
+    "tiktok",
+    "youtube"
+   ],
+   "title": "A cockpit with a seat that folds away, under $250: which one?",
+   "caption": "Eight cockpits on our list come with a seat in the box. Only two cost under $250, and only one of those folds flat after the race: the Next Level Racing GTLite, about $199, steel frame, fabric seat. It's made for gear and belt wheels, not a strong direct-drive base. Prices are our estimates. We earn from qualifying purchases. #simracing #simrig",
+   "script": "A seat, folds away, under $250? / The 8 cockpits with a seat in the box, in our list's order. / Rule 1: under $250, six out. / Rule 2: folds away, the GT Omega ART is out. / P1 Next Level Racing GTLite, $199. / roomracer.com/parts/cockpits.",
+   "ai": {
+    "generated": false,
+    "realistic": false
+   },
+   "prompts": {
+    "voice": "af_heart",
+    "speed": 1.08,
+    "spec": {
+     "tag": "Cockpits · Dec 8",
+     "tone": "#e67e22",
+     "fine": "Prices are our estimates of typical US prices (Dec 8, 2026), not a store's price. Synthetic voice. We earn from qualifying purchases.",
+     "hook": {
+      "kicker": "Shared room",
+      "title": "A cockpit with a seat that folds away, under $250?",
+      "say": "A cockpit with a seat, that folds away, for under two hundred fifty dollars?"
+     },
+     "rows": [
+      {
+       "id": "playseat-trophy",
+       "brand": "Playseat",
+       "name": "Trophy",
+       "value": "$599",
+       "note": "77",
+       "noteTone": "green"
+      },
+      {
+       "id": "playseat-challenge-x-logitech-g",
+       "brand": "Playseat",
+       "name": "Challenge X",
+       "value": "$289",
+       "note": "74",
+       "noteTone": "yellow"
+      },
+      {
+       "id": "next-level-racing-gtlite-pro",
+       "brand": "Next Level",
+       "name": "GTLite Pro",
+       "value": "$299",
+       "note": "74",
+       "noteTone": "yellow"
+      },
+      {
+       "id": "next-level-racing-gttrack",
+       "brand": "Next Level",
+       "name": "GTtrack",
+       "value": "$599",
+       "note": "70",
+       "noteTone": "yellow"
+      },
+      {
+       "id": "gt-omega-art",
+       "brand": "GT Omega",
+       "name": "ART Cockpit",
+       "value": "$190",
+       "note": "69",
+       "noteTone": "yellow"
+      },
+      {
+       "id": "playseat-evolution-pro-actifit",
+       "brand": "Playseat",
+       "name": "Evolution PRO",
+       "value": "$349",
+       "note": "68",
+       "noteTone": "yellow"
+      },
+      {
+       "id": "next-level-racing-gtlite",
+       "brand": "Next Level",
+       "name": "GTLite",
+       "value": "$199",
+       "note": "66",
+       "noteTone": "yellow"
+      },
+      {
+       "id": "next-level-racing-f-gt-lite",
+       "brand": "Next Level",
+       "name": "F-GT Lite",
+       "value": "$299",
+       "note": "65",
+       "noteTone": "yellow"
+      }
+     ],
+     "field": "Seat in the box · 8",
+     "grid": {
+      "label": "Seat in the box",
+      "sub": "Grid",
+      "say": "These eight come with a seat, in the order our list ranks them."
+     },
+     "rounds": [
+      {
+       "label": "Under $250",
+       "sub": "Rule 1",
+       "say": "First, keep it under two hundred fifty.",
+       "out": [
+        {
+         "id": "playseat-trophy",
+         "why": "$599"
+        },
+        {
+         "id": "playseat-challenge-x-logitech-g",
+         "why": "$289"
+        },
+        {
+         "id": "next-level-racing-gtlite-pro",
+         "why": "$299"
+        },
+        {
+         "id": "next-level-racing-gttrack",
+         "why": "$599"
+        },
+        {
+         "id": "playseat-evolution-pro-actifit",
+         "why": "$349"
+        },
+        {
+         "id": "next-level-racing-f-gt-lite",
+         "why": "$299"
+        }
+       ],
+       "outro": "Six are out. Two are left."
+      },
+      {
+       "label": "Folds away",
+       "sub": "Rule 2",
+       "say": "Then it has to fold flat when the race is over.",
+       "out": [
+        {
+         "id": "gt-omega-art",
+         "why": "Doesn't fold"
+        }
+       ]
+      }
+     ],
+     "winner": {
+      "id": "next-level-racing-gtlite",
+      "price": "$199",
+      "keep": 1,
+      "facts": [
+       {
+        "k": "Score",
+        "v": "66",
+        "tone": "yellow"
+       },
+       {
+        "k": "Seat",
+        "v": "In the box"
+       },
+       {
+        "k": "Frame",
+        "v": "Steel, folds"
+       }
+      ],
+      "line": "For gear and belt wheels. For a direct-drive base, look at the aluminum frames.",
+      "say": "P one: the Next Level Racing GT Lite, about a hundred ninety-nine, seat included, and it folds. It's made for gear and belt wheels, not a strong direct drive."
+     },
+     "end": {
+      "title": "Seat, size and fold, for every cockpit.",
+      "sub": "All 19 frames, with what comes in the box.",
+      "site": "roomracer.com/parts/cockpits",
+      "cta": "Full list: link in bio",
+      "say": "All nineteen cockpits, with the seat and the size, are on roomracer dot com, link in bio."
+     }
+    }
+   },
+   "captions": {
+    "youtube": "Eight cockpits on our list come with a seat in the box. Only two cost under $250, and only one of those folds flat after the race: the Next Level Racing GTLite, about $199, steel frame, fabric seat. It's made for gear and belt wheels, not a strong direct-drive base. Prices are our estimates. We earn from qualifying purchases. #simracing #simrig\n\nAll 19 cockpits, with seat and size: https://roomracer.com/parts/cockpits?src=yt-grid"
+   },
+   "earliest": "2026-11-15T12:10:00Z"
+  },
+  {
+   "id": "2026-W51-grid-aluminum-under-500",
+   "format": "grid",
+   "networks": [
+    "tiktok",
+    "youtube"
+   ],
+   "title": "An aluminum sim racing cockpit under $500: which one?",
+   "caption": "Aluminum profile is the frame people keep when the wheel gets stronger. Seven of the cockpits on our list are aluminum, and four of those cost under $500. Top of them: the Sim-Lab GT1 Evo, about $449, frame only, so budget for a seat. The Trak Racer TR80 Lite is close behind at about $499. Prices are our estimates. We earn from qualifying purchases. #simracing #simrig",
+   "script": "An aluminum cockpit under $500? / The 7 aluminum frames on our list, in order. / Rule: under $500, three out. / P1 Sim-Lab GT1 Evo $449, P2 Trak Racer TR80 Lite $499, P3 Fanatec CSL Cockpit $300. / roomracer.com/parts/cockpits.",
+   "ai": {
+    "generated": false,
+    "realistic": false
+   },
+   "prompts": {
+    "voice": "af_heart",
+    "speed": 1.08,
+    "spec": {
+     "tag": "Cockpits · Dec 8",
+     "tone": "#8a8f98",
+     "fine": "Prices are our estimates of typical US prices (Dec 8, 2026), not a store's price. Synthetic voice. We earn from qualifying purchases.",
+     "hook": {
+      "kicker": "Buy the frame once",
+      "title": "An aluminum cockpit under $500. Which one?",
+      "say": "An aluminum cockpit, for under five hundred dollars. Which one?"
+     },
+     "rows": [
+      {
+       "id": "sim-lab-gt1-evo",
+       "brand": "Sim-Lab",
+       "name": "GT1 Evo",
+       "value": "$449",
+       "note": "86",
+       "noteTone": "purple"
+      },
+      {
+       "id": "sim-lab-p1x-pro",
+       "brand": "Sim-Lab",
+       "name": "P1X Pro",
+       "value": "$749",
+       "note": "85",
+       "noteTone": "green"
+      },
+      {
+       "id": "trak-racer-tr80-lite",
+       "brand": "Trak Racer",
+       "name": "TR80 Lite",
+       "value": "$499",
+       "note": "84",
+       "noteTone": "green"
+      },
+      {
+       "id": "next-level-racing-f-gt-elite",
+       "brand": "Next Level",
+       "name": "F-GT Elite",
+       "value": "$899",
+       "note": "82",
+       "noteTone": "green"
+      },
+      {
+       "id": "next-level-racing-gt-elite",
+       "brand": "Next Level",
+       "name": "GTElite",
+       "value": "$699",
+       "note": "81",
+       "noteTone": "green"
+      },
+      {
+       "id": "fanatec-csl-cockpit",
+       "brand": "Fanatec",
+       "name": "CSL Cockpit",
+       "value": "$300",
+       "note": "76",
+       "noteTone": "green"
+      },
+      {
+       "id": "next-level-racing-gtlite-pro",
+       "brand": "Next Level",
+       "name": "GTLite Pro",
+       "value": "$299",
+       "note": "74",
+       "noteTone": "yellow"
+      }
+     ],
+     "field": "Aluminum frames · 7",
+     "grid": {
+      "label": "Aluminum frames",
+      "sub": "Grid",
+      "say": "The seven aluminum frames on our list, best first."
+     },
+     "rounds": [
+      {
+       "label": "Under $500",
+       "sub": "Rule 1",
+       "say": "Now keep it under five hundred.",
+       "out": [
+        {
+         "id": "sim-lab-p1x-pro",
+         "why": "$749"
+        },
+        {
+         "id": "next-level-racing-f-gt-elite",
+         "why": "$899"
+        },
+        {
+         "id": "next-level-racing-gt-elite",
+         "why": "$699"
+        }
+       ],
+       "outro": "Three are out. Four are left."
+      }
+     ],
+     "winner": {
+      "id": "sim-lab-gt1-evo",
+      "price": "$449",
+      "keep": 3,
+      "facts": [
+       {
+        "k": "Score",
+        "v": "86",
+        "tone": "purple"
+       },
+       {
+        "k": "Frame",
+        "v": "80/40 aluminum"
+       },
+       {
+        "k": "Seat",
+        "v": "Not included"
+       }
+      ],
+      "line": "P2: Trak Racer TR80 Lite, $499. P3: Fanatec CSL Cockpit, $300.",
+      "say": "P one is the Sim-Lab G T one Evo, about four forty-nine, frame only, so add a seat. Then the Trak Racer T R eighty Lite at four ninety-nine, and the Fanatec C S L Cockpit at three hundred."
+     },
+     "end": {
+      "title": "Which frame fits your room and your wheel?",
+      "sub": "Every cockpit with its price, its seat and its frame.",
+      "site": "roomracer.com/parts/cockpits",
+      "cta": "Full list: link in bio",
+      "say": "Every cockpit, with its frame and its seat, is on roomracer dot com, link in bio."
+     }
+    }
+   },
+   "captions": {
+    "youtube": "Aluminum profile is the frame people keep when the wheel gets stronger. Seven of the cockpits on our list are aluminum, and four of those cost under $500. Top of them: the Sim-Lab GT1 Evo, about $449, frame only, so budget for a seat. The Trak Racer TR80 Lite is close behind at about $499. Prices are our estimates. We earn from qualifying purchases. #simracing #simrig\n\nAll 19 cockpits, with frame and seat: https://roomracer.com/parts/cockpits?src=yt-grid"
+   },
+   "earliest": "2026-11-15T12:11:00Z"
+  },
+  {
+   "id": "2026-W51-grid-three-pedals-under-250",
+   "format": "grid",
+   "networks": [
+    "tiktok",
+    "youtube"
+   ],
+   "title": "Three pedals and a load-cell brake, under $250: which set?",
+   "caption": "A clutch pedal for the H-pattern, a load-cell brake for the stops, under $250. Seven sets on our list have three pedals, all with a load cell. Two cost under $250, and your wheel base picks between them: the Thrustmaster T-LCM, about $239, for most Thrustmaster bases (not the T248R or T598), or the Fanatec CSL Pedals with the Load Cell Kit, about $240, for a Fanatec base. Prices are our estimates. We earn from qualifying purchases. #simracing #loadcell",
+   "script": "Three pedals, load cell, under $250? / The 7 three-pedal sets on our list, in order. / Rule 1: under $500, two out. / Rule 2: under $250, three out. / P1 Thrustmaster T-LCM $239, P2 Fanatec CSL Pedals + Load Cell Kit $240. / roomracer.com/parts/pedals.",
+   "ai": {
+    "generated": false,
+    "realistic": false
+   },
+   "prompts": {
+    "voice": "af_heart",
+    "speed": 1.08,
+    "spec": {
+     "tag": "Pedals · Dec 8",
+     "tone": "#2f9e5b",
+     "fine": "Prices are our estimates of typical US prices (Dec 8, 2026), not a store's price. Synthetic voice. We earn from qualifying purchases.",
+     "hook": {
+      "kicker": "Add a clutch",
+      "title": "Three pedals and a load-cell brake for under $250. Which set is it?",
+      "say": "Three pedals and a load cell brake, for under two hundred fifty dollars?"
+     },
+     "rows": [
+      {
+       "id": "heusinkveld-ultimate-plus-3",
+       "brand": "Heusinkveld",
+       "name": "Ultimate+ (3)",
+       "value": "$1,399",
+       "note": "88",
+       "noteTone": "purple"
+      },
+      {
+       "id": "heusinkveld-sprint-3",
+       "brand": "Heusinkveld",
+       "name": "Sprint (3)",
+       "value": "$799",
+       "note": "84",
+       "noteTone": "green"
+      },
+      {
+       "id": "logitech-pro-racing-pedals",
+       "brand": "Logitech",
+       "name": "PRO Racing Pedals",
+       "value": "$300",
+       "note": "80",
+       "noteTone": "green"
+      },
+      {
+       "id": "simagic-p1000",
+       "brand": "Simagic",
+       "name": "P1000",
+       "value": "$469",
+       "note": "80",
+       "noteTone": "green"
+      },
+      {
+       "id": "fanatec-clubsport-pedals-v3",
+       "brand": "Fanatec",
+       "name": "ClubSport Pedals V3",
+       "value": "$430",
+       "note": "79",
+       "noteTone": "green"
+      },
+      {
+       "id": "thrustmaster-t-lcm",
+       "brand": "Thrustmaster",
+       "name": "T-LCM",
+       "value": "$239",
+       "note": "77",
+       "noteTone": "green"
+      },
+      {
+       "id": "fanatec-csl-pedals-lc",
+       "brand": "Fanatec",
+       "name": "CSL Pedals + Load Cell",
+       "value": "$240",
+       "note": "76",
+       "noteTone": "green"
+      }
+     ],
+     "field": "Three pedals · 7",
+     "grid": {
+      "label": "Three pedals, load cell",
+      "sub": "Grid",
+      "say": "Every three-pedal set on our list has a load cell brake. Here are the seven, best first."
+     },
+     "rounds": [
+      {
+       "label": "Under $500",
+       "sub": "Rule 1",
+       "say": "First, under five hundred.",
+       "out": [
+        {
+         "id": "heusinkveld-ultimate-plus-3",
+         "why": "$1,399"
+        },
+        {
+         "id": "heusinkveld-sprint-3",
+         "why": "$799"
+        }
+       ],
+       "outro": "Two are out."
+      },
+      {
+       "label": "Under $250",
+       "sub": "Rule 2",
+       "say": "Now under two hundred fifty.",
+       "out": [
+        {
+         "id": "logitech-pro-racing-pedals",
+         "why": "$300"
+        },
+        {
+         "id": "simagic-p1000",
+         "why": "$469"
+        },
+        {
+         "id": "fanatec-clubsport-pedals-v3",
+         "why": "$430"
+        }
+       ],
+       "outro": "Two are left."
+      }
+     ],
+     "winner": {
+      "id": "thrustmaster-t-lcm",
+      "price": "$239",
+      "keep": 2,
+      "facts": [
+       {
+        "k": "Score",
+        "v": "77",
+        "tone": "green"
+       },
+       {
+        "k": "Brake",
+        "v": "Load cell, 100 kg"
+       },
+       {
+        "k": "Pedals",
+        "v": "3"
+       }
+      ],
+      "line": "Not for a T248R or T598. P2: Fanatec CSL Pedals + Load Cell Kit, $240, for a Fanatec base.",
+      "say": "P one: the Thrustmaster T L C M, about two thirty-nine, for a Thrustmaster base. One dollar behind, the Fanatec C S L Pedals with the Load Cell Kit, for a Fanatec base."
+     },
+     "end": {
+      "title": "A clutch for shifting, a load cell for the brake.",
+      "site": "roomracer.com/parts/pedals",
+      "cta": "All 32 sets: link in bio",
+      "say": "All thirty-two pedal sets, with the pedal count and the brake, are on roomracer dot com, link in bio."
+     }
+    }
+   },
+   "captions": {
+    "youtube": "A clutch pedal for the H-pattern, a load-cell brake for the stops, under $250. Seven sets on our list have three pedals, all with a load cell. Two cost under $250, and your wheel base picks between them: the Thrustmaster T-LCM, about $239, for most Thrustmaster bases (not the T248R or T598), or the Fanatec CSL Pedals with the Load Cell Kit, about $240, for a Fanatec base. Prices are our estimates. We earn from qualifying purchases. #simracing #loadcell\n\nWhich pedals fit your wheel base: https://roomracer.com/parts/pedals?src=yt-grid"
+   },
+   "earliest": "2026-11-15T12:12:00Z"
+  },
+  {
+   "id": "2026-W51-grid-load-cell-clutch-under-500",
+   "format": "grid",
+   "networks": [
+    "tiktok",
+    "youtube"
+   ],
+   "title": "The best load-cell pedals with a clutch, under $500?",
+   "caption": "Ten pedal sets on our list cost under $500. One has no load cell, four have no clutch. Of the five left, the best-rated is Logitech's PRO Racing Pedals, about $300, with a load-cell brake and Hall-sensor throttle and clutch. They don't plug into a G29, G920 or G923, which keep their own pedals. Prices are our estimates. We earn from qualifying purchases. #simracing #loadcell",
+   "script": "Best load cell with a clutch under $500? / The 10 sets under $500, in our list's order. / Rule 1: load-cell brake, CSL Pedals out. / Rule 2: three pedals, four out. / P1 Logitech PRO Racing Pedals $300, P2 Simagic P1000 $469, P3 Fanatec ClubSport V3 $430. / roomracer.com/parts/pedals.",
+   "ai": {
+    "generated": false,
+    "realistic": false
+   },
+   "prompts": {
+    "voice": "af_heart",
+    "speed": 1.08,
+    "spec": {
+     "tag": "Pedals · Dec 8",
+     "tone": "#7d3cff",
+     "fine": "Prices are our estimates of typical US prices (Dec 8, 2026), not a store's price. Synthetic voice. We earn from qualifying purchases.",
+     "hook": {
+      "kicker": "Under $500",
+      "title": "The best load-cell pedals with a clutch, under $500?",
+      "say": "The best load cell pedals with a clutch, for under five hundred?"
+     },
+     "rows": [
+      {
+       "id": "moza-crp2-pedals",
+       "brand": "Moza",
+       "name": "CRP2",
+       "value": "$369",
+       "note": "82",
+       "noteTone": "green"
+      },
+      {
+       "id": "logitech-pro-racing-pedals",
+       "brand": "Logitech",
+       "name": "PRO Racing Pedals",
+       "value": "$300",
+       "note": "80",
+       "noteTone": "green"
+      },
+      {
+       "id": "simagic-p1000",
+       "brand": "Simagic",
+       "name": "P1000",
+       "value": "$469",
+       "note": "80",
+       "noteTone": "green"
+      },
+      {
+       "id": "fanatec-clubsport-pedals-v3",
+       "brand": "Fanatec",
+       "name": "ClubSport Pedals V3",
+       "value": "$430",
+       "note": "79",
+       "noteTone": "green"
+      },
+      {
+       "id": "asetek-forte-pedals",
+       "brand": "Asetek",
+       "name": "Forte Pedals",
+       "value": "$460",
+       "note": "79",
+       "noteTone": "green"
+      },
+      {
+       "id": "thrustmaster-t-lcm",
+       "brand": "Thrustmaster",
+       "name": "T-LCM",
+       "value": "$239",
+       "note": "77",
+       "noteTone": "green"
+      },
+      {
+       "id": "logitech-rs-pedals",
+       "brand": "Logitech",
+       "name": "RS Pedals",
+       "value": "$130",
+       "note": "76",
+       "noteTone": "green"
+      },
+      {
+       "id": "fanatec-csl-pedals-lc",
+       "brand": "Fanatec",
+       "name": "CSL Pedals + Load Cell",
+       "value": "$240",
+       "note": "76",
+       "noteTone": "green"
+      },
+      {
+       "id": "asetek-la-prima-pedals",
+       "brand": "Asetek",
+       "name": "La Prima Pedals",
+       "value": "$335",
+       "note": "74",
+       "noteTone": "yellow"
+      },
+      {
+       "id": "fanatec-csl-pedals",
+       "brand": "Fanatec",
+       "name": "CSL Pedals",
+       "value": "$140",
+       "note": "60"
+      }
+     ],
+     "field": "Under $500 · 10",
+     "grid": {
+      "label": "Under $500",
+      "sub": "Grid",
+      "say": "The ten sets under five hundred, in the order our list ranks them."
+     },
+     "rounds": [
+      {
+       "label": "Load-cell brake",
+       "sub": "Rule 1",
+       "say": "First, the brake has to measure pressure: a load cell.",
+       "out": [
+        {
+         "id": "fanatec-csl-pedals",
+         "why": "No load cell"
+        }
+       ],
+       "outro": "One is out."
+      },
+      {
+       "label": "Three pedals",
+       "sub": "Rule 2",
+       "say": "Then it needs a clutch.",
+       "out": [
+        {
+         "id": "moza-crp2-pedals",
+         "why": "Two pedals"
+        },
+        {
+         "id": "asetek-forte-pedals",
+         "why": "Two pedals"
+        },
+        {
+         "id": "logitech-rs-pedals",
+         "why": "Two pedals"
+        },
+        {
+         "id": "asetek-la-prima-pedals",
+         "why": "Two pedals"
+        }
+       ],
+       "outro": "Five are left."
+      }
+     ],
+     "winner": {
+      "id": "logitech-pro-racing-pedals",
+      "price": "$300",
+      "keep": 3,
+      "facts": [
+       {
+        "k": "Score",
+        "v": "80",
+        "tone": "green"
+       },
+       {
+        "k": "Brake",
+        "v": "Load cell"
+       },
+       {
+        "k": "Not for",
+        "v": "G29 · G920 · G923"
+       }
+      ],
+      "line": "P2: Simagic P1000, $469. P3: Fanatec ClubSport Pedals V3, $430.",
+      "say": "P one: Logitech's PRO Racing Pedals, about three hundred. Not for a G twenty-nine or G nine twenty-three. Then the Simagic P one thousand, and Fanatec's ClubSport V three."
+     },
+     "end": {
+      "title": "32 pedal sets, ranked, with the base each one needs.",
+      "sub": "Load cell or not, two pedals or three, and the price.",
+      "site": "roomracer.com/parts/pedals",
+      "cta": "Full list: link in bio",
+      "say": "All thirty-two pedal sets are on roomracer dot com, link in bio."
+     }
+    }
+   },
+   "captions": {
+    "youtube": "Ten pedal sets on our list cost under $500. One has no load cell, four have no clutch. Of the five left, the best-rated is Logitech's PRO Racing Pedals, about $300, with a load-cell brake and Hall-sensor throttle and clutch. They don't plug into a G29, G920 or G923, which keep their own pedals. Prices are our estimates. We earn from qualifying purchases. #simracing #loadcell\n\nAll the pedal sets, with brake and fit: https://roomracer.com/parts/pedals?src=yt-grid"
+   },
+   "earliest": "2026-11-15T12:13:00Z"
+  },
+  {
+   "id": "2026-W51-grid-handbrake-console",
+   "format": "grid",
+   "networks": [
+    "tiktok",
+    "youtube"
+   ],
+   "title": "A sim racing handbrake that works on a console: which one?",
+   "caption": "Rally and drift on a PS5 or Xbox want a handbrake, but four of the six we rank connect by USB only, so they need a PC. Two work on a console through the wheel base: the Fanatec ClubSport Handbrake V2, about $230, into a Fanatec base, and the Thrustmaster TSS Sparco Mod+, about $249, into a Thrustmaster base. Prices are our estimates. We earn from qualifying purchases. #simracing #rally",
+   "script": "A handbrake for a console? / The 6 we rank, in order. / Rule: works on a console. Four USB-only out. / P1 Fanatec ClubSport Handbrake V2 $230 into a Fanatec base; P2 Thrustmaster TSS Sparco Mod+ $249 into a Thrustmaster base. / roomracer.com/parts/handbrakes.",
+   "ai": {
+    "generated": false,
+    "realistic": false
+   },
+   "prompts": {
+    "voice": "af_heart",
+    "speed": 1.08,
+    "spec": {
+     "tag": "Handbrakes · Dec 8",
+     "tone": "#d4a017",
+     "fine": "Prices are our estimates of typical US prices (Dec 8, 2026), not a store's price. Synthetic voice. We earn from qualifying purchases.",
+     "hook": {
+      "kicker": "Rally on a console",
+      "title": "A handbrake that works on a PS5 or Xbox. Which one?",
+      "say": "A handbrake that works on a PS5 or an Xbox. Which one?"
+     },
+     "rows": [
+      {
+       "id": "heusinkveld-sim-handbrake",
+       "brand": "Heusinkveld",
+       "name": "Sim Handbrake",
+       "value": "$350",
+       "note": "82",
+       "noteTone": "green"
+      },
+      {
+       "id": "asetek-load-cell-handbrake",
+       "brand": "Asetek",
+       "name": "Load Cell Handbrake",
+       "value": "$179",
+       "note": "77",
+       "noteTone": "green"
+      },
+      {
+       "id": "simagic-tb-1",
+       "brand": "Simagic",
+       "name": "TB-1",
+       "value": "$139",
+       "note": "76",
+       "noteTone": "green"
+      },
+      {
+       "id": "moza-hbp-handbrake",
+       "brand": "Moza",
+       "name": "HBP",
+       "value": "$99",
+       "note": "72",
+       "noteTone": "yellow"
+      },
+      {
+       "id": "fanatec-clubsport-handbrake-v2",
+       "brand": "Fanatec",
+       "name": "ClubSport V2",
+       "value": "$230",
+       "note": "72",
+       "noteTone": "yellow"
+      },
+      {
+       "id": "thrustmaster-tss-handbrake-sparco-mod-plus",
+       "brand": "Thrustmaster",
+       "name": "TSS Sparco Mod+",
+       "value": "$249",
+       "note": "72",
+       "noteTone": "yellow"
+      }
+     ],
+     "field": "Handbrakes · 6",
+     "grid": {
+      "label": "Ranked by our score",
+      "sub": "Grid",
+      "say": "All six handbrakes we rank, best first."
+     },
+     "rounds": [
+      {
+       "label": "Works on a console",
+       "sub": "Rule 1",
+       "say": "A console has no USB port for a handbrake. It has to plug into the wheel base.",
+       "out": [
+        {
+         "id": "heusinkveld-sim-handbrake",
+         "why": "USB only"
+        },
+        {
+         "id": "asetek-load-cell-handbrake",
+         "why": "USB only"
+        },
+        {
+         "id": "simagic-tb-1",
+         "why": "USB only"
+        },
+        {
+         "id": "moza-hbp-handbrake",
+         "why": "USB only"
+        }
+       ],
+       "outro": "Four are out. Two are left."
+      }
+     ],
+     "winner": {
+      "id": "fanatec-clubsport-handbrake-v2",
+      "price": "$230",
+      "keep": 2,
+      "facts": [
+       {
+        "k": "Score",
+        "v": "72",
+        "tone": "yellow"
+       },
+       {
+        "k": "Console",
+        "v": "Into a Fanatec base"
+       },
+       {
+        "k": "PC",
+        "v": "USB"
+       }
+      ],
+      "line": "P2: Thrustmaster TSS Sparco Mod+, $249, into a Thrustmaster base; it is a sequential shifter too.",
+      "say": "P one: Fanatec's ClubSport Handbrake V two, about two thirty, into a Fanatec base. P two: Thrustmaster's T S S Sparco Mod plus, two forty-nine, into a Thrustmaster base, and it shifts too."
+     },
+     "end": {
+      "title": "Which handbrake plugs into your base?",
+      "sub": "All six, with the price and what each one connects to.",
+      "site": "roomracer.com/parts/handbrakes",
+      "cta": "Full list: link in bio",
+      "say": "All six handbrakes, and what each plugs into, are on roomracer dot com, link in bio."
+     }
+    }
+   },
+   "captions": {
+    "youtube": "Rally and drift on a PS5 or Xbox want a handbrake, but four of the six we rank connect by USB only, so they need a PC. Two work on a console through the wheel base: the Fanatec ClubSport Handbrake V2, about $230, into a Fanatec base, and the Thrustmaster TSS Sparco Mod+, about $249, into a Thrustmaster base. Prices are our estimates. We earn from qualifying purchases. #simracing #rally\n\nAll 6 handbrakes, with what each connects to: https://roomracer.com/parts/handbrakes?src=yt-grid"
+   },
+   "earliest": "2026-11-15T12:14:00Z"
+  }
+ ]
+}
