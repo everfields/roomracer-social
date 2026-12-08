@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-grid-load-cell-clutch-under-500-tiktok",
+  "network": "tiktok",
+  "format": "grid",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-grid-load-cell-clutch-under-500.mp4",
+    "sha256": "c9f1ae351a56b147cbbfab5fdb9903184f72f66c50ef97708b27481a26367589",
+    "kind": "video"
+  },
+  "caption": "Ten pedal sets on our list cost under $500. One has no load cell, four have no clutch. Of the five left, the best-rated is Logitech's PRO Racing Pedals, about $300, with a load-cell brake and Hall-sensor throttle and clutch. They don't plug into a G29, G920 or G923, which keep their own pedals. Prices are our estimates. We earn from qualifying purchases. #simracing #loadcell",
+  "title": "The best load-cell pedals with a clutch, under $500?",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-11-15T12:13:00Z"
+}
