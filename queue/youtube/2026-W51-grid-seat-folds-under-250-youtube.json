@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-grid-seat-folds-under-250-youtube",
+  "network": "youtube",
+  "format": "grid",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-grid-seat-folds-under-250.mp4",
+    "sha256": "f29499414ddf18ae5140831e566aaeb13599caffef29fc0ffc58a9b57586bf03",
+    "kind": "video"
+  },
+  "caption": "Eight cockpits on our list come with a seat in the box. Only two cost under $250, and only one of those folds flat after the race: the Next Level Racing GTLite, about $199, steel frame, fabric seat. It's made for gear and belt wheels, not a strong direct-drive base. Prices are our estimates. We earn from qualifying purchases. #simracing #simrig\n\nAll 19 cockpits, with seat and size: https://roomracer.com/parts/cockpits?src=yt-grid",
+  "title": "A cockpit with a seat that folds away, under $250: which one?",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-11-15T12:10:00Z"
+}
