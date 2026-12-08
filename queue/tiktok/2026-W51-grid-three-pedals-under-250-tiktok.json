@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-grid-three-pedals-under-250-tiktok",
+  "network": "tiktok",
+  "format": "grid",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-grid-three-pedals-under-250.mp4",
+    "sha256": "ffc321ce427ffcb904fd150fc9b502625a83f7553424812b1c29478bbbbd348b",
+    "kind": "video"
+  },
+  "caption": "A clutch pedal for the H-pattern, a load-cell brake for the stops, under $250. Seven sets on our list have three pedals, all with a load cell. Two cost under $250, and your wheel base picks between them: the Thrustmaster T-LCM, about $239, for most Thrustmaster bases (not the T248R or T598), or the Fanatec CSL Pedals with the Load Cell Kit, about $240, for a Fanatec base. Prices are our estimates. We earn from qualifying purchases. #simracing #loadcell",
+  "title": "Three pedals and a load-cell brake, under $250: which set?",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-11-15T12:12:00Z"
+}
